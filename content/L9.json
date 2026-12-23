@@ -1,0 +1,373 @@
+{
+ "id": "L9",
+ "titleEn": "Cutting fluids",
+ "titleAr": "سوائل القطع",
+ "sheet": "Sheet 4 (Q9 to Q16)",
+ "examNoteAr": "في فاينل 2025: ارسم graph الـ cooling والـ lubrication، وقارن soluble وsemi-synthetic وsynthetic (سؤال 5).",
+ "keyPoints": [
+  {
+   "en": "Three functions: lubrication (effective at lower speeds), cooling, chip removal.",
+   "ar": "3 وظايف: **Lubrication** (سرعات قليلة)، **Cooling** (سرعات عالية)، **Chip removal**."
+  },
+  {
+   "en": "Two categories: cutting oils (no water) and water-based fluids (three types).",
+   "ar": "نوعين كبار: **Cutting oils** من غير مية، و**Water-based** (3 أنواع)."
+  },
+  {
+   "en": "Soluble oil: 50% oil or more, milky. Semi-synthetic: about 5% to 35% oil, semi-transparent. Synthetic: no oil, clear.",
+   "ar": "**Soluble:** 50% زيت أو أكتر، لبني. **Semi-synthetic:** 5% لـ 35%، نص شفاف. **Synthetic:** 0% زيت، شفاف."
+  },
+  {
+   "en": "Less oil means better cooling and less lubrication.",
+   "ar": "كل ما الزيت يقل: cooling أحسن وlubrication أقل."
+  },
+  {
+   "en": "Water has the highest cooling intensity. Mineral oils have the highest lubrication intensity.",
+   "ar": "المية أعلى cooling، والـ mineral oil أعلى lubrication."
+  },
+  {
+   "en": "Application methods: manual, flooding, coolant-fed tooling, mist.",
+   "ar": "طرق: Manual, Flooding, Coolant-fed tooling, Mist."
+  },
+  {
+   "en": "Filtration prolongs fluid life and reduces disposal cost.",
+   "ar": "Filtration بيطوّل عمر السائل ويقلل تكلفة التخلص منه."
+  }
+ ],
+ "figures": [
+  {
+   "id": "fluids",
+   "titleEn": "Cooling vs lubrication graph",
+   "stepsAr": [
+    "المحاور: cooling رأسي، وlubrication أفقي.",
+    "المية فوق على الشمال: أعلى تبريد وأقل تزييت.",
+    "Water + additives: نفس التبريد مع تزييت أكتر.",
+    "Emulsifiable CF تحت المية بشوية.",
+    "Emulsions في النص، والـ additives بتزحزحها يمين.",
+    "Mineral oils تحت على اليمين، ومع additives أقصى تزييت."
+   ]
+  },
+  {
+   "id": "apply",
+   "titleEn": "Flooding directions",
+   "stepsAr": [
+    "من ناحية الـ chip: المعتاد.",
+    "على الـ flank: تبريد أحسن، خصوصًا بضغط 300 kPa أو أكتر.",
+    "Jet إضافي يشيل الـ chips (في الـ milling مثلًا)."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "headingEn": "Soluble, semi-synthetic and synthetic fluids",
+   "headingAr": "المقارنة اللي بتيجي (soluble, semi, synthetic)",
+   "explanationEn": [
+    "The three water-based fluids differ mainly in oil content. Less oil gives better cooling and less lubrication."
+   ],
+   "explanationAr": [],
+   "table": [
+    [
+     "",
+     "Soluble oil",
+     "Semi-synthetic",
+     "Synthetic"
+    ],
+    [
+     "Oil content",
+     "50% or more",
+     "About 5% to 35%",
+     "None"
+    ],
+    [
+     "Components",
+     "Mineral oil + emulsifiers",
+     "Mineral oil + synthetic chemicals, more emulsifier",
+     "Chemical lubricants, wetting agents, disinfectants"
+    ],
+    [
+     "Appearance",
+     "Milky",
+     "Semi-transparent",
+     "Clear"
+    ],
+    [
+     "Advantages",
+     "Cooling + lubrication, widely used, least expensive",
+     "Rapid heat dissipation, wettability, bacterial resistance, better rust prevention than synthetic",
+     "Excellent cooling, fine finish, tramp oil rejection, visibility"
+    ],
+    [
+     "Disadvantages",
+     "Bacterial growth, poor visibility",
+     "Higher cost than soluble, foaming, tramp oil contamination",
+     "Reduced lubricity, high alkalinity, foam, disposal problems"
+    ]
+   ],
+   "trapEn": "Semi-synthetic fluids prevent rust better than **synthetic** fluids. The lecture does not compare them with soluble oil.",
+   "trapAr": "الـ semi-synthetic أحسن في الـ rust prevention من الـ **synthetic**. المحاضرة ماقارنتش بالـ soluble."
+  },
+  {
+   "headingEn": "Why lubrication fails at high speed",
+   "headingAr": "ليه الـ lubrication بيفشل في السرعات العالية؟",
+   "explanationEn": [
+    "At high speed the motion of the chip prevents the fluid from reaching the tool-chip interface, and the high temperature vaporizes the oil before it can lubricate.",
+    "So cutting oils are used at relatively low speeds. Water is the base of coolants because of its high specific heat and thermal conductivity."
+   ],
+   "explanationAr": [
+    "سببين: حركة الـ chip بتمنع السائل يوصل للـ interface، والحرارة بتبخر الزيت قبل ما يزيّت.",
+    "عشان كدا الـ cutting oils للسرعات القليلة، والمية أساس الـ coolants لأن الـ specific heat والـ conductivity بتوعها عاليين."
+   ]
+  }
+ ],
+ "sheetQuestions": [
+  {
+   "id": "l9-q1",
+   "questionEn": "What are the advantages of applying cutting fluid in the cutting process?",
+   "answerEn": [
+    "Reduces friction between chip, tool and workpiece (lubrication)",
+    "Reduces the temperature of tool and work (cooling)",
+    "Washes away chips and controls dust",
+    "Improves surface finish",
+    "Reduces cutting forces and power",
+    "Helps prevent welding the chip to the tool",
+    "Reduces possible corrosion of work and machine",
+    "Reduces tool wear and increases tool life"
+   ],
+   "explanationEn": "They follow each other: less friction, less force, less heat, less wear, longer life.",
+   "explanationAr": "احتكاك أقل ← قوة أقل ← حرارة أقل ← wear أقل ← عمر أطول.",
+   "figures": []
+  },
+  {
+   "id": "l9-q2",
+   "questionEn": "What are the different types of cutting fluids? What are the methods of applying the cutting fluids through the cutting processes?",
+   "answerEn": [
+    "**Types:** cutting (mineral) oils, and water-based fluids: emulsions, semi-synthetic, synthetic.",
+    "**Methods:**",
+    [
+     "**Manual:** squirt can or brush, for low speeds",
+     "**Flooding:** recirculating system, up to 15 L/min per engaged cutting edge",
+     "**Coolant-fed tooling:** holes through the tool, useful in drilling",
+     "**Mist:** droplets suspended in air, cooling by evaporation"
+    ]
+   ],
+   "explanationEn": "In drilling the fluid is hard to deliver, so it passes through the drill.",
+   "explanationAr": "في الـ drilling السائل صعب يوصل، فبنعدّيه من جوا البنطة.",
+   "figures": [
+    "apply"
+   ]
+  },
+  {
+   "id": "l9-q3",
+   "questionEn": "What are the basic functions of cutting fluids?",
+   "answerEn": [
+    "**Lubrication:** reduces friction at the tool-chip and tool-work interfaces. Most effective at lower speeds.",
+    "**Cooling:** reduces the temperature of tool, work and chip, allowing higher speeds.",
+    "**Chip removal:** flushes chips away and prevents clogging or binding of the tool."
+   ],
+   "explanationEn": "Link each function to the speed that suits it.",
+   "explanationAr": "اربط كل وظيفة بالسرعة المناسبة ليها.",
+   "figures": []
+  },
+  {
+   "id": "l9-q4",
+   "questionEn": "What are the basic characteristics of the ideal cutting fluids?",
+   "answerEn": [
+    "Harmless to the operator",
+    "Harmless to the machine, and stable",
+    "Good heat transfer characteristics",
+    "Long useful life",
+    "Waste-treatable",
+    "Chemically inert with respect to the workpiece",
+    "Nonvolatile, nonfoaming and lubricating",
+    "High flash temperature"
+   ],
+   "explanationEn": "Order them: operator, machine, workpiece, then the properties of the fluid itself.",
+   "explanationAr": "رتبهم: operator, machine, الشغلانة (workpiece), وبعدها صفات السائل نفسه.",
+   "figures": []
+  },
+  {
+   "id": "l9-q5",
+   "questionEn": "Mention the types of cutting fluids? And give a definition for each of them",
+   "answerEn": [
+    "**Cutting oils (straight / neat):** oils with additives, used **without dilution** with water. Excellent lubricity, poor cooling.",
+    "**Emulsions (soluble oils):** oil droplets suspended in water with the aid of surface-active substances.",
+    "**Semi-synthetic:** large quantities of surface-active agents reduce the oil particle size until the fluid becomes transparent.",
+    "**Synthetic:** contain **no oil**, only water-soluble wetting agents, corrosion inhibitors and salts."
+   ],
+   "explanationEn": "Neat means pure: no water.",
+   "explanationAr": "Neat يعني صافي، من غير مية.",
+   "figures": []
+  },
+  {
+   "id": "l9-q6",
+   "questionEn": "What are the advantages of using filtration systems?",
+   "answerEn": [
+    "Prolonged cutting fluid life between changes",
+    "Reduced disposal cost",
+    "Cleaner fluid for a better working environment and fewer health hazards",
+    "Longer tool life"
+   ],
+   "explanationEn": "The lecture says the fluid can last up to a year, instead of changing it once or twice a month.",
+   "explanationAr": "المحاضرة ذكرت إن عمر السائل ممكن يوصل سنة بدل تغييره مرة أو مرتين في الشهر.",
+   "figures": []
+  },
+  {
+   "id": "l9-q7",
+   "questionEn": "What are the main differences between soluble oil, semisynthetic and synthetic fluids? And mention the advantages and the disadvantages of each of them.",
+   "answerEn": [
+    {
+     "t": [
+      [
+       "",
+       "Soluble oil",
+       "Semi-synthetic",
+       "Synthetic"
+      ],
+      [
+       "Components",
+       "Oil 50% or more, with emulsifiers",
+       "Oil 5% to 35%, synthetic chemicals, more emulsifiers",
+       "No oil: chemical lubricants, wetting additives, disinfectants"
+      ],
+      [
+       "Appearance",
+       "Milky",
+       "Semi-transparent",
+       "Clear"
+      ],
+      [
+       "Advantages",
+       "Cools and lubricates, least expensive",
+       "Rapid heat dissipation, bacterial resistance, better rust prevention than synthetic",
+       "Excellent cooling, fine surface finish, stability, visibility"
+      ],
+      [
+       "Disadvantages",
+       "Bacterial growth, poor visibility",
+       "Higher cost, foaming, tramp oil",
+       "Reduced lubricity, high alkalinity, foam, disposal"
+      ]
+     ]
+    }
+   ],
+   "explanationEn": "This came word for word in Final 2025. Appearance is the easiest mark: milky, semi-transparent, clear.",
+   "explanationAr": "جه بالنص في فاينل 2025. المظهر أسهل درجة: milky ثم semi ثم clear.",
+   "figures": []
+  },
+  {
+   "id": "l9-q8",
+   "questionEn": "Draw a graph that shows the equilibrium between the cooling and lubrication properties of the most applied cutting fluids.",
+   "answerEn": [
+    "Vertical axis: cooling intensity. Horizontal axis: lubrication intensity.",
+    "Water: highest cooling, lowest lubrication.",
+    "Emulsions: in the middle.",
+    "Mineral oils: highest lubrication, lowest cooling.",
+    "Additives move each fluid toward higher lubrication."
+   ],
+   "explanationEn": "This came in Final 2025. Practise drawing it without the names.",
+   "explanationAr": "جه في فاينل 2025. اتدرب على رسمه من غير أسماء.",
+   "figures": [
+    "fluids"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "questionEn": "Which type of cutting fluid forms a milky emulsion when mixed with water?",
+   "optionsEn": [
+    "Cutting oil",
+    "Soluble oil",
+    "Semi-synthetic fluids",
+    "Synthetic fluids"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Milky means soluble oil.",
+   "whyAr": "Milky = soluble.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Which type of cutting fluid is used without dilution with water?",
+   "optionsEn": [
+    "Cutting oil",
+    "Soluble oil",
+    "Semi-synthetic fluids",
+    "Synthetic fluids"
+   ],
+   "correctIndex": 0,
+   "whyEn": "These are the neat or straight oils.",
+   "whyAr": "Neat / straight oils.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The cutting fluids that provide excellent cooling and produce fine surface finishes",
+   "optionsEn": [
+    "Cutting oil",
+    "Soluble oil",
+    "Semi-synthetic fluids",
+    "Synthetic fluids"
+   ],
+   "correctIndex": 3,
+   "whyEn": "They contain no oil, so they cool better.",
+   "whyAr": "مفيش زيت، فالتبريد أعلى.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Lubrication by cutting fluids is most effective at",
+   "optionsEn": [
+    "High speeds",
+    "Lower speeds",
+    "All speeds equally",
+    "Zero feed"
+   ],
+   "correctIndex": 1,
+   "whyEn": "At high speed the fluid does not reach the interface, and it vaporizes.",
+   "whyAr": "في السرعات العالية السائل مايوصلش وبيتبخر."
+  },
+  {
+   "questionEn": "Semi-synthetic fluid provides better rust prevention than synthetic fluid",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "whyEn": "The lecture states it.",
+   "whyAr": "مكتوبة نصًا في L9."
+  },
+  {
+   "questionEn": "Better cooling in flooding is obtained by applying the fluid to the",
+   "optionsEn": [
+    "Chip side",
+    "Flank (clearance) face",
+    "Tool holder",
+    "Chuck"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Especially with a pressure of 300 kPa or more.",
+   "whyAr": "خصوصًا مع ضغط 300 kPa أو أكتر."
+  },
+  {
+   "questionEn": "Synthetic fluids contain mineral oil of",
+   "optionsEn": [
+    "50% or more",
+    "5% to 35%",
+    "10% to 40%",
+    "None"
+   ],
+   "correctIndex": 3,
+   "whyEn": "They are chemical solutions only.",
+   "whyAr": "chemical solutions بس."
+  },
+  {
+   "questionEn": "Which fluid has the lowest cost among the water-based types?",
+   "optionsEn": [
+    "Soluble oil",
+    "Semi-synthetic",
+    "Synthetic",
+    "All equal"
+   ],
+   "correctIndex": 0,
+   "whyEn": "That is why it is the most widely used.",
+   "whyAr": "وعشان كدا الأكثر استخدامًا."
+  }
+ ]
+}

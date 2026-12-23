@@ -1,0 +1,547 @@
+{
+ "id": "L2",
+ "titleEn": "Basic machine tool elements",
+ "titleAr": "أجزاء الماكينة والاهتزازات",
+ "sheet": "Sheet 1",
+ "examNoteAr": "في فاينل 2025: عرّف counterweight وloop stiffness وchatter (سؤال 3). ونفس الثلاثة جم في ميد 2026.",
+ "keyPoints": [
+  {
+   "en": "Six elements: frame, headstock, column, table, carriage (saddle), bed.",
+   "ar": "6 أجزاء: **Frame, Headstock, Column, Table, Carriage/Saddle, Bed**."
+  },
+  {
+   "en": "Axes: Z is parallel to the spindle, X is horizontal, Y completes the right-hand system.",
+   "ar": "المحاور: **Z** موازي للـ spindle، و**X** أفقي، و**Y** بيكمل الـ right-hand system."
+  },
+  {
+   "en": "Gray cast iron damps vibration. Cast steel withstands impact loads.",
+   "ar": "**Gray cast iron** بيمتص الاهتزاز. **Cast steel** بيتحمل الـ impact."
+  },
+  {
+   "en": "A welded frame saves up to 25% weight and is easier to modify, but absorbs vibration less.",
+   "ar": "**Welded frame** أخف 25% وأسهل في التعديل، بس بيمتص الاهتزاز أقل."
+  },
+  {
+   "en": "Loop stiffness is the combined stiffness of all components forming the loop. Static: constant loads. Dynamic: changing loads.",
+   "ar": "**Loop stiffness** = مقاومة السلسلة كلها من الـ tool للـ base للشغلانة. Static للحمل الثابت، وdynamic للمتغير."
+  },
+  {
+   "en": "Forced vibration has a periodic source. Chatter is created and amplified by the cutting action itself.",
+   "ar": "**Forced vibration** ليها مصدر بره القطع. **Chatter** القطع نفسه بيولّدها ويكبّرها."
+  },
+  {
+   "en": "Longer tool overhang or a thinner workpiece increases the risk of chatter.",
+   "ar": "Overhang أطول أو شغلانة أرفع = chatter أكتر."
+  }
+ ],
+ "figures": [
+  {
+   "id": "machine",
+   "titleEn": "Machine tool elements and axes",
+   "stepsAr": [
+    "ابدأ بالـ base، شايل كل حاجة.",
+    "الـ column رأسي، وبيوجّه الـ headstock.",
+    "الـ headstock بيطلع وينزل على الـ column.",
+    "منه بيخرج الـ spindle وعليه الـ tool.",
+    "الـ carriage / saddle فوق الـ base.",
+    "الـ table فوقها.",
+    "والشغلانة على الـ table.",
+    "آخر حاجة المحاور: Z مع الـ spindle دايمًا."
+   ]
+  },
+  {
+   "id": "counter",
+   "titleEn": "Counterweight system",
+   "stepsAr": [
+    "ارسم الـ column.",
+    "الـ headstock من ناحية.",
+    "بكرة فوق وchain عليها.",
+    "الـ counterweight من الناحية التانية (بيبقى مستخبي جوا الـ column).",
+    "الوزنين بيوازنوا بعض، فالـ screw والـ motor يرتاحوا."
+   ]
+  },
+  {
+   "id": "frames",
+   "titleEn": "Open vs closed frame",
+   "stepsAr": [
+    "C-frame مفتوح: القوة بتفتحه، فأقل stiffness.",
+    "Closed: القوة بتتوزع على الناحيتين، فأعلى stiffness."
+   ]
+  },
+  {
+   "id": "collets",
+   "titleEn": "Push-out vs draw-back collet",
+   "stepsAr": [
+    "Push-out: الـ collet بيتزق جوا الـ hood فيقفل على الـ stock.",
+    "Draw-back: الـ collet بيتسحب لورا جوا الـ hood فيقفل."
+   ]
+  },
+  {
+   "id": "holders",
+   "titleEn": "Mandrel, faceplate, collet",
+   "stepsAr": [
+    "Mandrel: للأسطواني اللي فيه خرم متشطب.",
+    "Faceplate: للمسطح والغير منتظم.",
+    "Collet: للـ bar stock."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "headingEn": "Welded or cast frame",
+   "headingAr": "Welded ولا cast؟",
+   "explanationEn": [
+    "Choose casting when the frame is too complex for welding, or when its weight is relatively important.",
+    "Choose welding to save weight and to make repairs and design changes easier."
+   ],
+   "explanationAr": [
+    "استخدم الـ casting لو الشكل معقد جدًا على اللحام، أو الوزن مهم."
+   ],
+   "table": [
+    [
+     "Point",
+     "Welded (fabricated)",
+     "Cast"
+    ],
+    [
+     "Weight",
+     "Saves up to 25%",
+     "Heavier"
+    ],
+    [
+     "Repair and design changes",
+     "Easy, no pattern cost",
+     "Costly patterns / cores"
+    ],
+    [
+     "Material",
+     "Various steel grades",
+     "Homogeneous"
+    ],
+    [
+     "Vibration",
+     "Absorbs less",
+     "Gray CI absorbs better"
+    ],
+    [
+     "Production rate",
+     "Lower",
+     "Suits high rates"
+    ]
+   ],
+   "trapEn": "Impact loads need **cast steel**. Vibration needs **gray cast iron**. This came in Final 2025 and Midterm 2026.",
+   "trapAr": "Impact loads = **cast steel**. Vibration = **gray cast iron**. السؤال ده جه في فاينل 2025 وميد 2026."
+  },
+  {
+   "headingEn": "Four types of horizontal boring machine",
+   "headingAr": "4 أنواع horizontal boring machines",
+   "explanationEn": [
+    "The four types differ in how the workpiece and the headstock are supported.",
+    "In the floor machine, the cross-feed is given by the spindle and not by the work, because the workpiece is very large and heavy."
+   ],
+   "explanationAr": [
+    "في الـ floor machine الـ cross-feed بييجي من الـ spindle مش من الشغلانة، لأن الشغلانة تقيلة."
+   ],
+   "table": [
+    [
+     "Type",
+     "Main component",
+     "Use"
+    ],
+    [
+     "Table",
+     "Table + saddle, moved by leadscrews",
+     "General work placed on the table"
+    ],
+    [
+     "Floor",
+     "Fixed floor plate with T-slots + runways",
+     "Very large, heavy workpieces"
+    ],
+    [
+     "Planer",
+     "Reciprocating table directly on the bed",
+     "Long work"
+    ],
+    [
+     "Multiple head",
+     "2 columns + cross rail, 2 to 4 headstocks",
+     "Several surfaces at the same time"
+    ]
+   ]
+  },
+  {
+   "headingEn": "Forced vibration or chatter",
+   "headingAr": "Forced vibration ولا chatter؟",
+   "explanationEn": [
+    "**Forced vibration** comes from a periodic force in the machine. Find the source, then isolate or remove it.",
+    "**Chatter** is self-induced: the cutting action itself creates and amplifies the instability.",
+    "Vibration can also be **external**, coming from a machine nearby."
+   ],
+   "explanationAr": [
+    "وفيه كمان **external** vibration من ماكينة جنبك."
+   ],
+   "table": [
+    [
+     "Point",
+     "Forced",
+     "Chatter (self-induced)"
+    ],
+    [
+     "Source",
+     "A periodic applied force",
+     "The cutting action itself (feedback loop)"
+    ],
+    [
+     "Examples",
+     "Imbalance, misalignment, gears, motors, pumps",
+     "Low rigidity, aggressive DOC or speed, long overhang, thin work"
+    ],
+    [
+     "Solution",
+     "Isolate or remove the source, shift the frequency",
+     "Change the tool or redesign the workpiece"
+    ]
+   ],
+   "trapEn": "The **thinner** workpiece is more susceptible to chatter, not the thicker one.",
+   "trapAr": "الشغلانة الـ **thinner** هي اللي بتعمل chatter أكتر، مش الـ thicker."
+  },
+  {
+   "headingEn": "Motors",
+   "headingAr": "Motors",
+   "explanationEn": [
+    "Constant speed with low or average starting torque describes the **AC motor**. DC motors give variable speed control."
+   ],
+   "explanationAr": [
+    "السؤال المعتاد: constant speed + low starting torque = **AC**."
+   ],
+   "table": [
+    [
+     "Motor",
+     "Speed",
+     "Starting torque"
+    ],
+    [
+     "AC",
+     "Primarily constant",
+     "Low or average"
+    ],
+    [
+     "DC series-wound",
+     "Drops when load rises",
+     "High"
+    ],
+    [
+     "DC shunt",
+     "More constant under load",
+     "Average"
+    ]
+   ]
+  }
+ ],
+ "sheetQuestions": [
+  {
+   "id": "l2-q1",
+   "questionEn": "What are the advantages and disadvantages of the fabricated frames of machine tools?",
+   "answerEn": [
+    "**Advantages:**",
+    [
+     "Weight saving up to 25%",
+     "Repairs are relatively easy",
+     "Various grades of steel in the same frame",
+     "Design changes are less costly (no patterns or cores)",
+     "Errors in machining or design are easier to correct",
+     "Material can be added near stress zones to control vibration and deflection"
+    ],
+    "**Disadvantages:**",
+    [
+     "Gray cast iron absorbs vibration better",
+     "Cast material is homogeneous, so chemical reactions are negligible",
+     "Casting may suit high production rates better",
+     "Heavy-duty frames may need considerable weight to absorb loads"
+    ]
+   ],
+   "explanationEn": "Every disadvantage of the welded frame is an advantage of casting. If you forget one, think of the advantages of the cast frame.",
+   "explanationAr": "العيوب كلها مكتوبة كمميزات للـ casting. لو نسيت، افتكر مميزات الـ cast.",
+   "figures": []
+  },
+  {
+   "id": "l2-q2",
+   "questionEn": "Sketch a machine tool and illustrate its various elements. Represent the machine tool axis in the drawing and explain the function of each element.",
+   "answerEn": [
+    "**Machine frame:** carries the machine, cast or welded.",
+    "**Headstock:** drives and feeds the cutting tool or rotates the part.",
+    "**Column:** gives vertical support and guides the headstock.",
+    "**Table:** supports, locates and clamps the workpiece.",
+    "**Carriage / saddle:** moves along the axis of the bed and supports the cross slide.",
+    "**Bed (base):** supports the other elements and allows linear motion of the table.",
+    "**Axes (ISO):** Z parallel to the spindle axis, X horizontal and parallel to the work-holding surface, Y completes the right-hand system."
+   ],
+   "explanationEn": "The drawing carries most of the marks. Draw it twice from memory.",
+   "explanationAr": "الرسمة هنا بالدرجة الأولى. ارسمها من الذاكرة مرتين على ورق.",
+   "figures": [
+    "machine"
+   ]
+  },
+  {
+   "id": "l2-q3",
+   "questionEn": "What are the main differences between table, floor, planer, and multiple head boring machines?",
+   "answerEn": [
+    {
+     "t": [
+      [
+       "Type",
+       "Main component",
+       "Use"
+      ],
+      [
+       "Table",
+       "Table and saddle, adjusted by leadscrews",
+       "Workpiece placed on the table"
+      ],
+      [
+       "Floor",
+       "Fixed floor plate with T-slots, column on runways",
+       "Very large and heavy workpieces"
+      ],
+      [
+       "Planer",
+       "Reciprocating table sliding directly on the bed",
+       "Long work"
+      ],
+      [
+       "Multiple head",
+       "Two columns, cross rail, 2 to 4 headstocks",
+       "Simultaneous machining of different surfaces, horizontal and vertical"
+      ]
+     ]
+    }
+   ],
+   "explanationEn": "This came in Midterm 2026 with the same wording: main component and use.",
+   "explanationAr": "جه في ميد 2026 بنفس الصيغة: main component and use.",
+   "figures": []
+  },
+  {
+   "id": "l2-q4",
+   "questionEn": "What is the counterweight system and mention its function in large machines? Represent your answer with sketch.",
+   "answerEn": [
+    "A weight connected to the heavy headstock by a **chain over a pulley**, hidden inside the column.",
+    "Functions:",
+    [
+     "Offset (stabilize) the headstock",
+     "Eliminate inertia: reduce the load on the screw and motor, so less lifting horsepower",
+     "Enhance processing precision and speed"
+    ]
+   ],
+   "explanationEn": "It works like a lift: a weight balances the cabin, so the motor has less to do.",
+   "explanationAr": "زي الأسانسير: وزن قصاد الكابينة فالموتور يرتاح.",
+   "figures": [
+    "counter"
+   ]
+  },
+  {
+   "id": "l2-q5",
+   "questionEn": "What is the loop stiffness and mention their types and the difference between them?",
+   "answerEn": [
+    "**Loop stiffness:** the combination of the stiffness of each component of the machine-tool system forming a loop. It is the resistance to deformation under the loads applied during machining, to keep the relative position between tool and workpiece.",
+    "**Static:** ability to withstand static or quasi-static loads, such as its own weight or standard cutting loads.",
+    "**Dynamic:** ability to resist dynamic loads, i.e. changing forces with certain amplitude and frequency."
+   ],
+   "explanationEn": "The difference is the load: constant, or changing with time. The weakest link weakens the whole loop.",
+   "explanationAr": "الفرق في نوع الحمل: ثابت ولا متغير مع الزمن. وأضعف حلقة بتضعّف السلسلة كلها.",
+   "figures": [
+    "frames"
+   ]
+  },
+  {
+   "id": "l2-q6",
+   "questionEn": "What are the sources of vibration during cutting operation in the machine tool, and what are the differences between them?",
+   "answerEn": [
+    "**External:** from a nearby machine, interfering with the resonant frequency of a component.",
+    "**Internal forced:** caused by a periodic force: imbalance, misalignment, gear drives, motors, pumps. Solution: isolate or remove the source, or change one of the frequencies.",
+    "**Internal self-induced (chatter):** the cutting action itself creates and amplifies a dynamic instability (feedback loop). Solution: change the tool or redesign the workpiece."
+   ],
+   "explanationEn": "Forced vibration has a source you can remove. The source of chatter is the cutting itself.",
+   "explanationAr": "الفرق الأساسي: الـ forced ليها مصدر تقدر تشيله، والـ chatter مصدرها القطع نفسه.",
+   "figures": []
+  },
+  {
+   "id": "l2-q7",
+   "questionEn": "Define the self-induced vibration (Chatter)? And mention its advantages and its causes?",
+   "answerEn": [
+    "**Chatter:** a violent relative vibration between work and tool, where the cutting action itself creates and amplifies a dynamic instability.",
+    "**Adverse effects:** on surface finish, machining accuracy and tool life.",
+    "**Causes:**",
+    [
+     "Interaction of the chip removal process",
+     "Lack of rigidity of the machine structure",
+     "Aggressive depth of cut, width of cut or spindle speed",
+     "Tooling: wrong tool, excessive wear, unbalanced holder, long overhang",
+     "Workpiece stiffness and elasticity, especially thin-walled parts",
+     "Operating speed close to a natural frequency (resonance)"
+    ]
+   ],
+   "explanationEn": "The sheet says \"advantages\", but it most likely means disadvantages, because the lecture calls chatter undesirable.",
+   "explanationAr": "كلمة advantages في الشيت غالبًا مقصود بيها disadvantages، لأن المحاضرة بتقول إن الـ chatter undesirable.",
+   "figures": []
+  },
+  {
+   "id": "l2-q8",
+   "questionEn": "Mention the types of chucks and the differences between them?",
+   "answerEn": [
+    "**Universal:** all jaws keep a concentric relationship when the wrench turns.",
+    "**Independent:** each jaw has its own adjusting screw.",
+    "**Combination:** independent jaws plus a separate wrench opening that controls all jaws together.",
+    "**Drill chuck:** a small universal screw chuck used on drill presses, and on lathes for drilling and centering.",
+    "Magnetic chuck: holds ferrous work when the forces are low."
+   ],
+   "explanationEn": "Universal holds round work quickly. Independent suits irregular or off-center work.",
+   "explanationAr": "Universal للشغلانة المدوّرة بسرعة، وindependent للغير منتظم أو الـ off-center.",
+   "figures": []
+  },
+  {
+   "id": "l2-q9",
+   "questionEn": "Mention with drawing, the difference between the push-out and draw-back collets?",
+   "answerEn": [
+    "**Push-out:** the plunger moves the tapered split end **forward** into the taper of the hood, so the collet tightens on the stock. The hood is screwed on a threaded spindle.",
+    "**Draw-back:** the collet is **drawn back** against a tapered hood to tighten.",
+    "Both tighten because of the taper."
+   ],
+   "explanationEn": "One is pushed and the other is pulled. The taper does the closing in both.",
+   "explanationAr": "واحد بيتزق وواحد بيتسحب، والـ taper هو اللي بيقفل في الحالتين.",
+   "figures": [
+    "collets"
+   ]
+  },
+  {
+   "id": "l2-q10",
+   "questionEn": "What are the functions of each of the following holding workpiece: Collet, Mandrel and faceplates? Represent your answer with the aid of drawing.",
+   "answerEn": [
+    "**Collet:** holds **bar stock** (round, square, hexagonal).",
+    "**Mandrel:** holds cylindrical work that is already **bored or reamed**, between centers. Solid (slight taper) or expanding.",
+    "**Faceplate:** holds **flat plates and irregular shapes** by clamps, bolts or a fixture."
+   ],
+   "explanationEn": "Link each one to the shape of the work: bar, bored part, irregular part.",
+   "explanationAr": "اربط كل واحد بشكل الشغلانة: قضيب، مخروم، غير منتظم.",
+   "figures": [
+    "holders"
+   ]
+  },
+  {
+   "id": "l2-q11",
+   "questionEn": "How to design the machine tool structure? And the factors that must be considered during designing the machine tool structure?",
+   "answerEn": [
+    "Resolve the structure into elements modeled as **beams subject to transverse bending and torsion**.",
+    "Factors:",
+    [
+     "Size and shape of the workpiece",
+     "Cutting processes, operating and loading conditions",
+     "Allowable stresses in the material",
+     "Shapes and sizes of the cross sections of the members"
+    ]
+   ],
+   "explanationEn": "The first two factors decide the shape. The last two decide the load it can carry.",
+   "explanationAr": "أول عاملين بيحددوا الشكل، وآخر اتنين بيحددوا الحمل اللي يستحمله.",
+   "figures": []
+  }
+ ],
+ "quiz": [
+  {
+   "questionEn": "Machine frames that withstand impact loads are made of",
+   "optionsEn": [
+    "Gray cast iron",
+    "Cast steel",
+    "Aluminum",
+    "Ceramics"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Cast steel has the impact strength. Gray cast iron is for vibration.",
+   "whyAr": "Cast steel عنده impact strength. الـ gray CI للاهتزاز.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Planer machines are supported by",
+   "optionsEn": [
+    "Saddle and cross slide",
+    "Floor plate",
+    "Reciprocating table",
+    "Two vertical columns"
+   ],
+   "correctIndex": 2,
+   "whyEn": "The planer type takes its name from its reciprocating table.",
+   "whyAr": "الاسم نفسه جاي من الـ reciprocating table.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The motor that has constant speed and low starting torque",
+   "optionsEn": [
+    "AC motor",
+    "DC motor",
+    "Series-wound motor",
+    "Shunt motor"
+   ],
+   "correctIndex": 0,
+   "whyEn": "The lecture says the AC motor has mainly constant speed, and its drawback is the starting torque.",
+   "whyAr": "L2 بتقول إن الـ AC primarily constant speed وعيبه الـ starting torque.",
+   "source": "Midterm 2026"
+  },
+  {
+   "questionEn": "Thicker workpieces are more susceptible to chatter than thinner ones",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "whyEn": "It is the opposite: a thinner workpiece has less stiffness.",
+   "whyAr": "العكس: الأرفع أقل stiffness.",
+   "source": "Midterm 2026"
+  },
+  {
+   "questionEn": "One of the advantages of magnetic chucks is that the workpiece can be subjected to a large force during cutting",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Magnetic chucks are used only when the cutting forces are low.",
+   "whyAr": "بتستخدم بس لما القوى تكون قليلة.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The Z-axis is arranged parallel to",
+   "optionsEn": [
+    "The table",
+    "The machine spindle",
+    "The column",
+    "The bed"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Z is always along the spindle axis.",
+   "whyAr": "Z مع محور الـ spindle دايمًا."
+  },
+  {
+   "questionEn": "An open C-shaped frame, compared with a closed frame, has",
+   "optionsEn": [
+    "Higher stiffness",
+    "Lower stiffness",
+    "Equal stiffness",
+    "No stiffness"
+   ],
+   "correctIndex": 1,
+   "whyEn": "The open frame opens up under the load.",
+   "whyAr": "المفتوح بيتفتح تحت الحمل."
+  },
+  {
+   "questionEn": "The machine used for very large and heavy workpieces",
+   "optionsEn": [
+    "Table machine",
+    "Floor machine",
+    "Planer machine",
+    "Drill press"
+   ],
+   "correctIndex": 1,
+   "whyEn": "The workpiece stays on a fixed floor plate and the column moves.",
+   "whyAr": "الشغلانة ثابتة على floor plate والـ column بيتحرك."
+  }
+ ]
+}

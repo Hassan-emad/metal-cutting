@@ -1,0 +1,26 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`saved progress > keeps every saved id 1`] = `
+{
+  "activities": {
+    "L1": "moves viewer quiz",
+    "L2": "parts quiz",
+    "L4": "forces power circle forces3d quiz",
+    "L5": "tool3d quiz",
+    "L6": "predict order speeds quiz",
+    "L7": "wear3d quiz",
+    "L8": "taylor calculator quiz",
+    "L9": "sort compare quiz",
+  },
+  "lessons": {
+    "L1": "start moves turning shaping milling machines holes structure summary",
+    "L2": "start parts counter frame stiffness vibration boring collets motors summary",
+    "L4": "start ortho chip tanphi circle derive power affects summary",
+    "L5": "start parts motions planes pr sections change why summary",
+    "L6": "start forms zones types breakers speed heat summary",
+    "L7": "start where mech1 mech2 compare measure types summary",
+    "L8": "start curve speed taylor nc criteria order summary",
+    "L9": "start jobs compare graph fast methods summary",
+  },
+}
+`;

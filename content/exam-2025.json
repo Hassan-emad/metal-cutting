@@ -1,0 +1,104 @@
+{
+ "title": "Final 2025",
+ "minutes": 180,
+ "points": 90,
+ "mcqAndTrueFalse": "every quiz item whose source is \"Final 2025\" (20 MCQ + 9 True/False)",
+ "omitted": "True/False 10 (semi-synthetic vs soluble oil rust prevention): L9 only compares with synthetic fluids, so the answer is not settled.",
+ "written": [
+  {
+   "id": "Q3-1",
+   "questionEn": "Sketch drilling, turning, milling and shaping in the simplest way and illustrate on each: the relative motions (feed direction and cutting speed), and the number of cutting edges.",
+   "answerFrom": "l1-q5"
+  },
+  {
+   "id": "Q3-2a",
+   "questionEn": "Define: Counterweight system and mention its function",
+   "answerFrom": "l2-q4"
+  },
+  {
+   "id": "Q3-2b",
+   "questionEn": "Define: Loop stiffness and explain the difference between its types",
+   "answerFrom": "l2-q5"
+  },
+  {
+   "id": "Q3-2c",
+   "questionEn": "Define: Self-induced vibration (Chatter) and mention its main causes",
+   "answerFrom": "l2-q7"
+  },
+  {
+   "id": "Q3-2d",
+   "questionEn": "Define: Groove chip breaker type and explain how the cutting conditions affect its dimensions",
+   "answerFrom": "l6-q10"
+  },
+  {
+   "id": "Q3-3",
+   "questionEn": "Illustrate Friction force, normal force to friction, shear force and normal force to shear in orthogonal cutting. Draw Merchant circular force diagram and derive equations for F, N, Fs and Fn as function of Cutting force Fc and Thrust force Ft.",
+   "answerFrom": "l4-q1"
+  },
+  {
+   "id": "Q4-1",
+   "questionEn": "Explain the importance of cutting tool geometry in (a) chip control, (b) increasing productivity and (c) tool life.",
+   "answerFrom": "l5-q2"
+  },
+  {
+   "id": "Q4-2",
+   "questionEn": "Compare continuous chips, continuous chips with BUE, and discontinuous chips: workpiece material, cutting conditions, surface finish and their disadvantages",
+   "answerFrom": "l6-q4"
+  },
+  {
+   "id": "Q4-3",
+   "questionEn": "With the aid of drawing, explain the advantages and the disadvantages of changing: the tool cutting edge angle, the rake angle, the flank angle",
+   "answerFrom": "l5-q5"
+  },
+  {
+   "id": "Q4-4",
+   "questionEn": "A machine tool is machining a steel block where the length of the cut is 6 in., and the chip is straightened to 4.8 in. The rake angle is 40°. Cutting speed 35 ft/min, depth of cut = 0.008 in., horizontal and vertical cutting force = 300 and 100 lb. Find the coefficient of friction, chip ratio, thickness of the chip, shear plane angle, and velocity of the chip along the tool face. Find the horsepower at the spindle and at the motor if the efficiency is 85%.",
+   "given": {
+    "al": 40,
+    "Fc": 300,
+    "Ft": 100,
+    "L": 6,
+    "Lc": 4.8,
+    "vc": 35,
+    "t": 0.008,
+    "E": 0.85
+   },
+   "answerEn": [
+    "$F = F_t cos α + F_c sin α = 100 cos 40° + 300 sin 40° = 269.4 lb$",
+    "$N = F_c cos α − F_t sin α = 300 cos 40° − 100 sin 40° = 165.5 lb$",
+    "$μ = F / N = 269.4 / 165.5 = 1.628$",
+    "$r = L_c / L = 4.8 / 6 = 0.800$",
+    "$t_c = t / r = 0.008 / 0.800 = 0.0100 in$",
+    "$tan φ = r cos α / (1 − r sin α) = 1.262$, so $φ = 51.60°$",
+    "$v_f = r v_c = 0.800 × 35 = 28.00 ft/min$",
+    "$HP_s = F_c v_c / 33000 = 300 × 35 / 33000 = 0.318 hp$",
+    "$HP_m = HP_s / E = 0.318 / 0.85 = 0.374 hp$"
+   ]
+  },
+  {
+   "id": "Q5-1",
+   "questionEn": "A carbide tool was tested on a steel workpiece, and it was found that: The tool life is 60 min when the speed is 103 m/min. The tool life is 8 min when the speed is 213 m/min. What is the expected life for a velocity of 167 m/min? What is the velocity for 25 min of life?",
+   "answerFrom": "l8-q4"
+  },
+  {
+   "id": "Q5-2i",
+   "questionEn": "Define the following wear mechanisms: Oxidation, Diffusion, and Adhesion",
+   "answerFrom": "l7-q2"
+  },
+  {
+   "id": "Q5-2ii",
+   "questionEn": "With the help of drawing, show different types of tool wear (at least four) and mention the main causes of them",
+   "answerFrom": "l7-q1"
+  },
+  {
+   "id": "Q5-3",
+   "questionEn": "Draw a graph that shows the equilibrium between the cooling and lubrication properties of the most applied cutting fluids.",
+   "answerFrom": "l9-q8"
+  },
+  {
+   "id": "Q5-4",
+   "questionEn": "Compare soluble oil, semisynthetic and synthetic fluids: 1. main differences (components and appearance), 2. advantages, 3. disadvantages",
+   "answerFrom": "l9-q7"
+  }
+ ]
+}

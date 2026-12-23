@@ -1,0 +1,477 @@
+{
+ "id": "midterm-2026",
+ "title": "Midterm 2026",
+ "date": "November 2026",
+ "minutes": 90,
+ "points": 50,
+ "course": "Theory of Metal Cutting (DPE 321)",
+ "parts": [
+  {
+   "title": "Question 1",
+   "points": 15,
+   "objective": [
+    {
+     "questionEn": "During turning operation, the feed movement comes from",
+     "optionsEn": [
+      "Spindle",
+      "Headstock",
+      "Carriage",
+      "Tailstock"
+     ],
+     "correctIndex": 2,
+     "whyEn": "The tool moves in a carriage. This longitudinal movement is the feed.",
+     "whyAr": "الـ tool ماشية على الـ carriage، والحركة دي هي الـ feed.",
+     "lecture": "L1-08"
+    },
+    {
+     "questionEn": "During shaping operation, the cutting tool reciprocates while the workpiece feeds laterally.",
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "correctIndex": 0,
+     "whyEn": "In shaping the tool reciprocates. In planing the workpiece does.",
+     "whyAr": "في الـ shaping الـ tool هي اللي رايحة جاية، وفي الـ planing الشغلانة.",
+     "lecture": "L1-11"
+    },
+    {
+     "questionEn": "In which one of these milling processes is the axis of rotation normal to the flat surface of the workpiece?",
+     "optionsEn": [
+      "Slab milling",
+      "Side milling",
+      "Face milling",
+      "Form milling"
+     ],
+     "correctIndex": 2,
+     "whyEn": "In face milling the axis is normal to the machined surface.",
+     "whyAr": "في الـ face milling المحور عمودي على السطح.",
+     "lecture": "L1-05"
+    },
+    {
+     "questionEn": "Machine frames that withstand impact loads are made of",
+     "optionsEn": [
+      "Gray cast iron",
+      "Cast steel",
+      "Aluminum",
+      "Ceramics"
+     ],
+     "correctIndex": 1,
+     "whyEn": "Cast steel has impact strength. Gray cast iron is chosen for **damping**.",
+     "whyAr": "impact يعني cast steel. لو قال damping تبقى gray cast iron.",
+     "lecture": "L2-06"
+    },
+    {
+     "questionEn": "The motor that has constant speed and low starting torque",
+     "optionsEn": [
+      "AC motor",
+      "DC motor",
+      "Series-wound motor",
+      "Shunt motor"
+     ],
+     "correctIndex": 0,
+     "whyEn": "The lecture says the AC motor has mainly constant speed, and its drawback is the starting torque.",
+     "whyAr": "الـ AC motor سرعته ثابتة وعيبه الـ starting torque.",
+     "lecture": "L2-18"
+    },
+    {
+     "questionEn": "The photo illustrates the basic elements of a machine tool. Element No. 2 is",
+     "optionsEn": [
+      "Headstock",
+      "Workpiece",
+      "Column",
+      "Base"
+     ],
+     "correctIndex": 0,
+     "whyEn": "No. 2 is the headstock. It moves up and down on the column and holds the spindle (No. 3).",
+     "whyAr": "رقم 2 هو الـ headstock اللي شايل الـ spindle.",
+     "lecture": "L2-02",
+     "figure": "machine"
+    },
+    {
+     "questionEn": "This photo represents which machine tool type?",
+     "optionsEn": [
+      "Table machine",
+      "Floor machine",
+      "Planer machine",
+      "Multiple head machine"
+     ],
+     "correctIndex": 0,
+     "whyEn": "The photo is a table-type horizontal boring machine: it has a table and a saddle, and the workpiece is on the table.",
+     "whyAr": "الشغلانة محطوطة على table وتحتها saddle، يبقى دي table machine.",
+     "lecture": "L2-04",
+     "figure": "machine"
+    },
+    {
+     "questionEn": "Thicker workpieces are more susceptible to chatter than thinner ones.",
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "correctIndex": 1,
+     "whyEn": "It is the opposite: a thinner workpiece has less stiffness, so it chatters more.",
+     "whyAr": "العكس: الرفيع stiffness بتاعته أقل فبيعمل chatter أكتر.",
+     "lecture": "L2-16"
+    },
+    {
+     "questionEn": "The tool force that consumes the greatest amount of the power is",
+     "optionsEn": [
+      "Tangential force",
+      "Feed force",
+      "Radial force",
+      "Axial force"
+     ],
+     "correctIndex": 0,
+     "whyEn": "The tangential cutting force $F_c$ is the largest and acts along the highest velocity.",
+     "whyAr": "الـ tangential force هي الأكبر وماشية مع أعلى سرعة.",
+     "lecture": "L4-04"
+    },
+    {
+     "questionEn": "The friction force is developed along the",
+     "optionsEn": [
+      "Shear plane",
+      "Tool-chip interface",
+      "Tool-workpiece interface",
+      "Workpiece surface"
+     ],
+     "correctIndex": 1,
+     "whyEn": "It acts on the rake face, between the chip and the tool.",
+     "whyAr": "الاحتكاك بين الـ chip ووش الـ tool.",
+     "lecture": "L4-08"
+    },
+    {
+     "questionEn": "The velocity of the chip is ...... the cutting velocity",
+     "optionsEn": [
+      "Larger than",
+      "Smaller than",
+      "The same as",
+      "Not affected by"
+     ],
+     "correctIndex": 1,
+     "whyEn": "$v_f = r v_c$ and $r < 1$.",
+     "whyAr": "عشان $r < 1$ تبقى سرعة الـ chip أقل.",
+     "lecture": "L4-13"
+    },
+    {
+     "questionEn": "In turning operation, the radial force works in the direction resisting",
+     "optionsEn": [
+      "The cutting speed",
+      "The feed rate",
+      "The depth of cut",
+      "None of them"
+     ],
+     "correctIndex": 2,
+     "whyEn": "The radial force tries to push the tool out of the work, so it acts against the depth of cut.",
+     "whyAr": "الـ radial force بتزق الـ tool لبره، يعني ضد الـ depth of cut.",
+     "lecture": "L4-04",
+     "inferred": true
+    },
+    {
+     "questionEn": "The resultant cutting speed angle is the angle between the direction of",
+     "optionsEn": [
+      "Primary and feed motions",
+      "Primary and resultant motions",
+      "Feed and resultant motions",
+      "None of them"
+     ],
+     "correctIndex": 1,
+     "whyEn": "It is called $η$. It is usually very small.",
+     "whyAr": "اسمها $η$، بين اتجاه الـ primary motion والـ resultant motion، وبتبقى صغيرة جدًا.",
+     "lecture": "L5-03"
+    },
+    {
+     "questionEn": "The cutting tool plane that is perpendicular to the reference plane and contains the direction of feed motion",
+     "optionsEn": [
+      "Working plane",
+      "Tool back plane",
+      "Tool cutting edge plane",
+      "Orthogonal plane"
+     ],
+     "correctIndex": 0,
+     "whyEn": "This is the definition of the assumed working plane $P_f$.",
+     "whyAr": "ده تعريف الـ working plane بالحرف: عمودي على $P_r$ وفيه اتجاه الـ feed.",
+     "lecture": "L5-09"
+    },
+    {
+     "questionEn": "The increase in the approach angle reduces the feed rate, thus reducing the productivity.",
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "correctIndex": 1,
+     "whyEn": "Increasing the approach angle allows a **higher** feed. In milling, 45° allows 1.4 times the feed.",
+     "whyAr": "العكس: زيادة الـ approach angle بتسمح بـ feed أعلى، يعني إنتاجية أعلى.",
+     "lecture": "L5-04"
+    }
+   ]
+  },
+  {
+   "title": "Question 2",
+   "points": 18,
+   "written": [
+    {
+     "id": "Q2-a1",
+     "questionEn": "What is the main difference between peripheral and face milling operations? Illustrate with a sketch.",
+     "answerFrom": [
+      "l1-q1"
+     ],
+     "figures": [
+      "mill2"
+     ]
+    },
+    {
+     "id": "Q2-a2",
+     "questionEn": "What is the main difference between drilling and reaming operations? Illustrate with a sketch.",
+     "answerFrom": [
+      "l1-q3"
+     ],
+     "figures": [
+      "drillream"
+     ]
+    },
+    {
+     "id": "Q2-a3",
+     "questionEn": "What is the main difference between orthogonal and oblique cutting? Illustrate with a sketch.",
+     "answerFrom": [
+      "l4-q2"
+     ],
+     "figures": [
+      "ortho"
+     ]
+    },
+    {
+     "id": "Q2-a4",
+     "questionEn": "What is the main difference between the saddle and the cross-slide in the table machine? Illustrate with a sketch.",
+     "figures": [
+      "machine"
+     ],
+     "inferred": true,
+     "answerEn": [
+      {
+       "t": [
+        [
+         "Item",
+         "Saddle (carriage)",
+         "Cross-slide"
+        ],
+        [
+         "Place in the table machine",
+         "Directly under the table",
+         "Under the saddle, on the guideway of the base"
+        ],
+        [
+         "Movement",
+         "Moves the table along the X axis",
+         "Moves along the Z axis, perpendicular to the saddle movement"
+        ],
+        [
+         "Job",
+         "Carries the table and the workpiece",
+         "Carries the saddle and table. Its movement brings the work toward or away from the tool"
+        ]
+       ]
+      },
+      "Together they give the table a two-axis movement in the horizontal plane."
+     ],
+     "explanationAr": "الاتنين بيحركوا الـ table في اتجاهين متعامدين في المستوى الأفقي. الجدول مقري من رسمة الماكينة في L2-02. في الـ lathe الترتيب معكوس: الـ saddle ماشي على الـ bed وهو اللي شايل الـ cross-slide (L2-10)."
+    },
+    {
+     "id": "Q2-b1",
+     "questionEn": "Compare welded and cast frames in the machine tool fabrication (at least three items).",
+     "answerEn": [
+      {
+       "t": [
+        [
+         "Item",
+         "Welded (fabricated)",
+         "Cast"
+        ],
+        [
+         "Weight",
+         "Up to 25% lighter",
+         "Heavier. The weight helps absorb loads in heavy-duty machines"
+        ],
+        [
+         "Vibration",
+         "Absorbs less",
+         "Gray cast iron absorbs vibration better"
+        ],
+        [
+         "Material",
+         "Different steels can be used in one frame",
+         "One homogeneous material, so chemical reactions are negligible"
+        ],
+        [
+         "Changing the design",
+         "Less costly: no patterns or cores",
+         "Needs new patterns and cores"
+        ],
+        [
+         "Repair and errors",
+         "Easier to repair and correct",
+         "Harder"
+        ],
+        [
+         "Best for",
+         "Adding material near the stress zones",
+         "Complex shapes and high production rates"
+        ]
+       ]
+      }
+     ],
+     "explanationAr": "دي مقارنة معمولة من مميزات وعيوب الـ fabricated frame في المحاضرة. لو السؤال طالب 3 بنود اكتب: الوزن، الـ vibration، تكلفة تغيير التصميم.",
+     "figures": []
+    },
+    {
+     "id": "Q2-b2",
+     "questionEn": "Compare table, floor, planer, and multiple head boring machines in the main component and the use of each one.",
+     "answerFrom": [
+      "l2-q3"
+     ],
+     "figures": []
+    },
+    {
+     "id": "Q2-c1",
+     "questionEn": "Define loop stiffness and mention its types and the difference between them.",
+     "answerFrom": [
+      "l2-q5"
+     ],
+     "figures": [
+      "frames"
+     ]
+    },
+    {
+     "id": "Q2-c2",
+     "questionEn": "Define self-induced vibrations (chatter) and mention two of its causes.",
+     "answerFrom": [
+      "l2-q7"
+     ],
+     "figures": []
+    },
+    {
+     "id": "Q2-c3",
+     "questionEn": "Define the counterweight system and mention two of its functions.",
+     "answerFrom": [
+      "l2-q4"
+     ],
+     "figures": [
+      "counter"
+     ]
+    }
+   ],
+   "groupPoints": {
+    "a": 8,
+    "b": 4,
+    "c": 6
+   }
+  },
+  {
+   "title": "Question 3",
+   "points": 17,
+   "written": [
+    {
+     "id": "Q3-a",
+     "questionEn": "Illustrate friction force, normal force to friction, shear force and normal force to shear in orthogonal cutting. Derive equations for F, N, Fs and Fn as function of cutting force Fc and thrust force Ft.",
+     "points": 3,
+     "answerFrom": [
+      "l4-q1"
+     ],
+     "figures": [
+      "merchant",
+      "cut"
+     ]
+    },
+    {
+     "id": "Q3-b",
+     "questionEn": "A machine tool is machining a steel block where the length of the cut is 8 in., and the chip is straightened to 5.2 in. The rake angle of the tool is 20°. Cutting speed = 80 ft/min, depth of cut = 0.015 in., horizontal and vertical cutting force = 925 and 320 lb. Find the coefficient of friction, chip ratio, thickness of the chip, shear plane angle, velocity of the chip along the tool face and the velocity along the shear plane. Find the horsepower at the spindle and at the motor if the efficiency is 65%.",
+     "points": 4,
+     "answerEn": [
+      "$F = F_t cos α + F_c sin α = 320 cos 20° + 925 sin 20° = 617.1 lb$",
+      "$N = F_c cos α − F_t sin α = 925 cos 20° − 320 sin 20° = 759.8 lb$",
+      "$μ = F / N = 617.1 / 759.8 = 0.812$",
+      "$r = L_c / L = 5.2 / 8 = 0.650$",
+      "$t_c = t / r = 0.015 / 0.6500 = 0.0231 in$",
+      "$tan φ = r cos α / (1 − r sin α) = 0.7854$, so $φ = 38.15°$",
+      "$v_f = r v_c = 0.6500 × 80 = 52.0 ft/min$",
+      "$v_s = v_c cos α / cos(φ − α) = 80 cos 20° / cos(38.15° − 20°) = 79.11 ft/min$",
+      "$HP_s = F_c v_c / 33000 = 925 × 80 / 33000 = 2.242 hp$",
+      "$HP_m = HP_s / E = 2.242 / 0.65 = 3.450 hp$"
+     ],
+     "explanationAr": "الترتيب ثابت: F و N ثم μ، بعدها r و tc و φ، بعدها السرعات، وآخر حاجة الـ horsepower. خد بالك إن N فيها ناقص، والأفقي هو $F_c$ والرأسي هو $F_t$.",
+     "figures": [],
+     "given": {
+      "al": 20,
+      "Fc": 925,
+      "Ft": 320,
+      "L": 8,
+      "Lc": 5.2,
+      "vc": 80,
+      "t": 0.015,
+      "E": 0.65
+     }
+    },
+    {
+     "id": "Q3-c",
+     "questionEn": "Draw a single point cutting tool in the reference plane and illustrate the basic planes and angles: the working plane, the tool back plane, the tool cutting edge plane, the orthogonal plane, approach angle, cutting-edge angle, and minor cutting-edge angle.",
+     "points": 3,
+     "answerFrom": [
+      "l5-q3"
+     ],
+     "answerMore": [
+      "**Angles in $P_r$:**",
+      [
+       "Approach angle **Ψ**: between $P_s$ and $P_p$",
+       "Cutting-edge angle **$κ_r$**: between $P_s$ and $P_f$",
+       "Minor cutting-edge angle **$κ_{r1}$**: between the minor cutting-edge plane and $P_f$"
+      ]
+     ],
+     "figures": [
+      "refplane"
+     ]
+    },
+    {
+     "id": "Q3-d1",
+     "questionEn": "Discuss the direct effect of the tool geometry in the machining operation (at least 3 items).",
+     "points": 3,
+     "answerFrom": [
+      "l5-q2"
+     ],
+     "figures": []
+    },
+    {
+     "id": "Q3-d2",
+     "questionEn": "Discuss the effect of changing (increasing and decreasing) the rake angle and the tool cutting edge angle in the cutting operations.",
+     "points": 4,
+     "answerEn": [
+      "**Increasing the rake angle (more positive):**",
+      [
+       "(+) less horsepower, lower cutting force and lower tool-chip temperature",
+       "(−) weaker cutting wedge: the normal force bends the tip, so it can chip",
+       "(−) smaller tool-chip contact area, so the normal force moves closer to the cutting edge",
+       "(−) the hottest region moves toward the cutting edge, so tool life falls"
+      ],
+      "**Decreasing the rake angle (toward negative):**",
+      [
+       "(+) the normal force compresses the tool, so the cutting edge is much stronger",
+       "(−) greater normal force, cutting force and power"
+      ],
+      "**Decreasing κr:**",
+      [
+       "(+) wider chip, better heat removal, longer tool life",
+       "(−) larger radial force, so less accuracy and stability if the holder or fixture is not rigid"
+      ],
+      "**Increasing κr:**",
+      [
+       "(+) smaller radial force, better accuracy and stability",
+       "(−) narrower chip, poorer heat removal, shorter tool life"
+      ]
+     ],
+     "explanationAr": "اعمل عنوان لكل زاوية وتحته الزيادة والنقصان، بـ (+) و (−). لو قللت $κ_r$ عمر الـ tool بيزيد بس الـ radial force بتزيد.",
+     "figures": [
+      "rake2",
+      "kr2"
+     ]
+    }
+   ]
+  }
+ ]
+}

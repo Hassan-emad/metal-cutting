@@ -1,0 +1,384 @@
+{
+ "id": "L5",
+ "titleEn": "Cutting tool geometry",
+ "titleAr": "مستويات وزوايا الـ tool",
+ "sheet": "Sheet 3 (part 1)",
+ "examNoteAr": "في فاينل 2025: أهمية الـ geometry، ومميزات وعيوب تغيير 3 زوايا بالرسم (سؤال 4). وميد 2026 طلب رسم المستويات.",
+ "keyPoints": [
+  {
+   "en": "Three motions: primary ($v_c$), feed ($v_f$), resultant ($v_e$). The angle between primary and resultant is $η$.",
+   "ar": "3 حركات: **Primary** ($v_c$)، **Feed** ($v_f$)، **Resultant** ($v_e$). والزاوية بين الـ primary والـ resultant اسمها $η$."
+  },
+  {
+   "en": "$P_r$ is perpendicular to the primary motion. All other planes are defined relative to it.",
+   "ar": "$P_r$ (reference) عمودي على الـ primary motion، وكل المستويات متعرّفة بالنسبة له."
+  },
+  {
+   "en": "$P_f$ contains the feed. $P_p$ is perpendicular to both. $P_s$ contains the cutting edge. $P_o$ is perpendicular to the projection of the edge.",
+   "ar": "$P_f$ فيه الـ feed. $P_p$ عمودي على الاتنين. $P_s$ فيه الـ cutting edge. $P_o$ عمودي على مسقط الحافة."
+  },
+  {
+   "en": "Measured in $P_r$: $κ_r$, $κ_{r1}$ and $Ψ$, with $κ_r + Ψ = 90°$.",
+   "ar": "في $P_r$ بنقيس: $κ_r$ و$κ_{r1}$ و$Ψ$. و $κ_r + Ψ = 90°$."
+  },
+  {
+   "en": "Measured in the sections: rake $γ$, flank $α$, wedge $β$, with $α + β + γ = 90°$.",
+   "ar": "في المقاطع بنقيس: $γ$ (rake) و$α$ (flank) و$β$ (wedge). و $α + β + γ = 90°$."
+  },
+  {
+   "en": "A larger rake or flank angle makes the wedge smaller, so the edge becomes weaker.",
+   "ar": "أي زاوية بتزود راحة القطع (rake أو flank) بتاكل من الـ wedge، فالقوة بتقل."
+  }
+ ],
+ "figures": [
+  {
+   "id": "refplane",
+   "titleEn": "Tool in the reference plane: planes and angles",
+   "stepsAr": [
+    "ارسم سن الـ tool: 1-2 الـ major edge، و1-3 الـ minor edge.",
+    "خط أفقي F-F: الـ working plane Pf، وفيه الـ feed.",
+    "خط رأسي P-P: الـ back plane Pp.",
+    "مدّ الحافة 1-2: ده الـ cutting edge plane Ps.",
+    "خط عمودي على الحافة O-O: الـ orthogonal plane Po.",
+    "الزوايا: κr بين الحافة وF-F، وΨ بين الحافة وP-P، وκr1 للـ minor edge."
+   ]
+  },
+  {
+   "id": "section",
+   "titleEn": "Rake, flank and wedge angles",
+   "stepsAr": [
+    "ارسم مقطع الـ tool.",
+    "Pr أفقي (عمودي على vc)، وخط رأسي من السن.",
+    "γ بين Pr والـ rake face.",
+    "α بين الرأسي والـ flank face.",
+    "اللي فاضل بينهم β: الـ wedge."
+   ]
+  },
+  {
+   "id": "motions",
+   "titleEn": "Primary and feed motions",
+   "stepsAr": [
+    "Turning: الشغلانة بتلف، والـ tool بيتغذى.",
+    "Drilling: الـ tool بيلف وينزل.",
+    "Up milling: دوران الـ cutter عكس الـ feed عند التلامس.",
+    "Down milling: دوران الـ cutter مع الـ feed عند التلامس."
+   ]
+  },
+  {
+   "id": "kr2",
+   "titleEn": "Effect of the cutting edge angle",
+   "stepsAr": [
+    "κr كبيرة: chip أضيق، والحرارة متركزة.",
+    "κr صغيرة: chip أعرض، والحرارة بتتوزع، بس الـ radial force بتزيد."
+   ]
+  },
+  {
+   "id": "rake2",
+   "titleEn": "Positive and negative rake",
+   "stepsAr": [
+    "Positive: القوة بتتني السن (bending)، فممكن يحصل chipping.",
+    "Negative: القوة بتضغط السن (compression)، فالحافة أقوى."
+   ]
+  },
+  {
+   "id": "flank2",
+   "titleEn": "Effect of the flank angle",
+   "stepsAr": [
+    "α = 0: الـ flank بيحك بالكامل، وغالبًا الـ tool ينكسر.",
+    "α أكبر من 0: فيه clearance والاحتكاك بيقل."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "headingEn": "The tool planes",
+   "headingAr": "طريقة حفظ المستويات",
+   "explanationEn": [
+    "$P_r$ is perpendicular to the primary motion. Every other plane is defined relative to it.",
+    "To remember them: $P_f$ contains the **feed**, $P_s$ contains the major cutting edge, and $P_o$ is **orthogonal** to the projection of that edge."
+   ],
+   "explanationAr": [
+    "$P_f$: حرف f = feed. $P_s$: فيه الحافة. $P_o$: orthogonal عليها."
+   ],
+   "table": [
+    [
+     "Plane",
+     "How it is defined",
+     "Section"
+    ],
+    [
+     "Pr reference",
+     "⊥ primary motion",
+     "the paper"
+    ],
+    [
+     "Pf working",
+     "⊥ Pr, contains the feed",
+     "F-F"
+    ],
+    [
+     "Pp back",
+     "⊥ Pr and Pf",
+     "P-P"
+    ],
+    [
+     "Ps cutting edge",
+     "⊥ Pr, contains the major edge 1-2",
+     "1-2 line"
+    ],
+    [
+     "Po orthogonal",
+     "⊥ projection of the cutting edge",
+     "O-O"
+    ],
+    [
+     "Pn normal",
+     "⊥ the cutting edge itself",
+     "N-N"
+    ]
+   ],
+   "trapEn": "Symbols change from L4. Here $γ$ = rake, $α$ = flank and $β$ = wedge. In L4, $α$ = rake and $β$ = friction angle.",
+   "trapAr": "الرموز اتغيرت عن L4: هنا $γ$ = rake، و$α$ = flank، و$β$ = wedge. في L4 كانت $α$ = rake و$β$ = friction."
+  },
+  {
+   "headingEn": "Advantages and disadvantages of changing the angles",
+   "headingAr": "مميزات وعيوب تغيير الزوايا",
+   "explanationEn": [
+    "Each change has a price. A larger rake or flank angle makes cutting easier but leaves a smaller, weaker wedge.",
+    "Example for an HSS face milling cutter: if tool life at $κ_r = 60°$ is 100%, it is 190% at 30° and 650% at 10°."
+   ],
+   "explanationAr": [
+    "مثال من L5 لـ HSS face milling: عند $κ_r = 60°$ العمر 100%، وعند 30° بيبقى 190%، وعند 10° بيبقى 650%."
+   ],
+   "table": [
+    [
+     "Change",
+     "Advantage",
+     "Disadvantage"
+    ],
+    [
+     "Decrease κr",
+     "Wider chip, better heat removal, longer tool life",
+     "Higher radial force, less accuracy and stability"
+    ],
+    [
+     "Increase rake γ",
+     "Less power, cutting force and temperature",
+     "Weaker wedge, contact and max temperature move toward the edge"
+    ],
+    [
+     "Increase flank α",
+     "Less rubbing and flank wear, sharper edge, less heat",
+     "Smaller wedge β: weaker edge, less heat dissipation"
+    ]
+   ],
+   "trapEn": "If the question says **increasing** $κ_r$, reverse the first row: the advantage is a lower radial force, and the disadvantage is a shorter tool life.",
+   "trapAr": "السؤال ممكن يقول **increasing** $κ_r$: اعكس الجدول. الميزة تبقى radial force أقل، والعيب عمر أقل."
+  },
+  {
+   "headingEn": "Why tool geometry matters",
+   "headingAr": "ليه الـ geometry مهمة؟",
+   "explanationEn": [
+    "Tool geometry directly affects five things: **chip control, productivity, tool life, cutting force** and **quality** of the machined surface.",
+    "In milling, increasing the lead angle to 45° allows the feed rate to be increased 1.4-fold.",
+    "When the inclination angle $λ_s$ is positive, the chip flows to the left. When it is negative, the chip flows to the right."
+   ],
+   "explanationAr": [
+    "5 حاجات: **Chip control, Productivity, Tool life, Cutting force, Quality**.",
+    "زيادة الـ lead angle لـ 45° في الـ milling بتسمح بزيادة الـ feed بـ 1.4 مرة.",
+    "$λ_s$ موجبة: الـ chip يروح شمال. سالبة: يمين."
+   ]
+  }
+ ],
+ "sheetQuestions": [
+  {
+   "id": "l5-q1",
+   "questionEn": "Draw the following operation: turning, drilling, up milling and down milling. Then determine the direction of primary, feed and resultant motion and the direction of their velocities",
+   "answerEn": [
+    "Turning: primary = workpiece rotation, feed = tool along the axis.",
+    "Drilling: primary = drill rotation, feed = drill axially.",
+    "Up milling: the cutter velocity at the contact is **opposite** to the workpiece feed.",
+    "Down milling: the cutter velocity at the contact is in the **same** direction as the workpiece feed.",
+    "The resultant motion ($v_e$) is the vector sum of $v_c$ and $v_f$. The angle between $v_c$ and $v_e$ is $η$, usually very small."
+   ],
+   "explanationEn": "Every drawing needs three arrows: the direction of primary, feed and resultant motion (DPM, DFM and DRM).",
+   "explanationAr": "على كل رسمة 3 أسهم: DPM وDFM وDRM.",
+   "figures": [
+    "motions"
+   ]
+  },
+  {
+   "id": "l5-q2",
+   "questionEn": "How does tool geometry affect the chip control, productivity of machining and tool life?",
+   "answerEn": [
+    "**Chip control:** geometry defines the direction of chip flow, which controls chip breakage and evacuation.",
+    "**Productivity:** the feed per revolution can be increased by adjusting the cutting edge angle. In milling, a lead angle of 45° allows a 1.4-fold feed rate.",
+    "**Tool life:** geometry defines",
+    [
+     "the magnitude and direction of the cutting force",
+     "the sliding velocity at the tool-chip interface",
+     "the distribution of thermal energy",
+     "the temperature distribution in the cutting wedge"
+    ]
+   ],
+   "explanationEn": "This came word for word in Final 2025 (question 4, part 1).",
+   "explanationAr": "جه بالنص في فاينل 2025 (سؤال 4 فقرة 1).",
+   "figures": []
+  },
+  {
+   "id": "l5-q3",
+   "questionEn": "Draw a single point cutting tool and illustrate the basic planes on the drawing including, the working plane, the tool back plane, the tool cutting edge plane, the orthogonal plane.",
+   "answerEn": [
+    "**Working plane Pf (F-F):** perpendicular to Pr and contains the feed direction.",
+    "**Back plane Pp (P-P):** perpendicular to Pr and Pf.",
+    "**Cutting edge plane Ps:** perpendicular to Pr and contains the major cutting edge 1-2.",
+    "**Orthogonal plane Po (O-O):** perpendicular to the projection of the cutting edge in Pr."
+   ],
+   "explanationEn": "This came in Midterm 2026. Practise the drawing from memory.",
+   "explanationAr": "جه في ميد 2026. اتدرب على رسمها من الذاكرة.",
+   "figures": [
+    "refplane"
+   ]
+  },
+  {
+   "id": "l5-q4",
+   "questionEn": "Illustrate the basic tool angle (approach angle, cutting-edge angle, minor cutting-edge angle, rake angle, flank angle and wedge angle) in the reference plane, the back plane and the working plane of a single point cutting tool.",
+   "answerEn": [
+    "In Pr:",
+    [
+     "Approach angle **Ψ**: between Ps and Pp",
+     "Cutting edge angle **κr**: between Ps and Pf",
+     "Minor cutting edge angle **κr1**: between the minor edge plane and Pf"
+    ],
+    "In Pf (side), Pp (back):",
+    [
+     "Rake angle **γ**: between Pr and the rake plane",
+     "Flank angle **α**: between the perpendicular to Pr and the flank plane",
+     "Wedge angle **β**: between the rake and flank planes"
+    ]
+   ],
+   "explanationEn": "Section F-F gives the side rake and side relief. Section P-P gives the back rake and end relief.",
+   "explanationAr": "مقطع F-F بيدي side rake وside relief، ومقطع P-P بيدي back rake وend relief.",
+   "figures": [
+    "refplane",
+    "section"
+   ]
+  },
+  {
+   "id": "l5-q5",
+   "questionEn": "What are the advantages and the disadvantages of increasing the tool cutting edge angle, the rake angle, and the flank angle?",
+   "answerEn": [
+    "**Increasing κr:** (+) lower radial force, so better accuracy and stability. (−) smaller chip width, poorer heat removal, shorter tool life.",
+    "**Increasing the rake angle:** (+) lower power, cutting force and tool-chip temperature. (−) weaker cutting wedge (bending, chipping), smaller contact area with the normal force closer to the edge, maximum temperature shifts toward the cutting edge.",
+    "**Increasing the flank angle:** (+) less rubbing and flank wear, smaller cutting-edge radius, less heat. (−) smaller wedge angle, so lower strength and heat dissipation."
+   ],
+   "explanationEn": "Final 2025 asked for this with the aid of drawing, so add a small sketch for each angle.",
+   "explanationAr": "فاينل 2025 طلبه with the aid of drawing، فارسم رسمة صغيرة لكل زاوية.",
+   "figures": [
+    "kr2",
+    "rake2",
+    "flank2"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "questionEn": "The acute angle that the tool cutting edge plane makes with the assumed working plane is",
+   "optionsEn": [
+    "Approach angle",
+    "Cutting edge angle",
+    "Minor cutting-edge angle",
+    "Wedge angle"
+   ],
+   "correctIndex": 1,
+   "whyEn": "With $P_f$ the angle is $κ_r$. With $P_p$ it is $Ψ$.",
+   "whyAr": "مع $P_f$ = $κ_r$، ومع $P_p$ = $Ψ$.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The decreasing of tool cutting edge angle increases",
+   "optionsEn": [
+    "Chip width",
+    "Heat removal",
+    "Tool life",
+    "All of them"
+   ],
+   "correctIndex": 3,
+   "whyEn": "They follow each other: a wider chip, better heat removal, a longer tool life.",
+   "whyAr": "سلسلة واحدة: عرض ← حرارة أحسن ← عمر أطول.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The cutting tool plane that is perpendicular to reference plane and contains the direction of feed motion",
+   "optionsEn": [
+    "Working plane",
+    "Tool back plane",
+    "Tool cutting edge plane",
+    "Orthogonal plane"
+   ],
+   "correctIndex": 0,
+   "whyEn": "$P_f$: the f stands for feed.",
+   "whyAr": "$P_f$: f = feed.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The normal force in a cutting tool with negative rake angle is much higher than positive rake angle",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "whyEn": "It is higher, but it compresses the wedge, so the edge withstands it.",
+   "whyAr": "أعلى، بس بتضغط السن فالحافة بتستحمل.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The increase in the approach angle reduces the feed rate, thus reducing productivity",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "whyEn": "It is the opposite: a 45° lead angle allows a 1.4-fold feed rate.",
+   "whyAr": "العكس: 45° بتسمح بـ 1.4 مرة feed.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The resultant cutting speed angle is the angle between the direction of",
+   "optionsEn": [
+    "Primary and feed motions",
+    "Primary and resultant motions",
+    "Feed and resultant motions",
+    "None of them"
+   ],
+   "correctIndex": 1,
+   "whyEn": "It is called $η$ and it is very small.",
+   "whyAr": "اسمها $η$ وصغيرة جدًا.",
+   "source": "Midterm 2026"
+  },
+  {
+   "questionEn": "In L5 notation, α + β + γ equals",
+   "optionsEn": [
+    "45°",
+    "90°",
+    "180°",
+    "360°"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Flank, wedge and rake angles add up to 90° in the same section.",
+   "whyAr": "flank + wedge + rake = 90° في نفس المقطع."
+  },
+  {
+   "questionEn": "When the flank angle is 0°, the flank surface",
+   "optionsEn": [
+    "Does not touch the work",
+    "Is in full contact and causes high friction",
+    "Becomes the rake face",
+    "Has the longest life"
+   ],
+   "correctIndex": 1,
+   "whyEn": "The whole flank rubs on the machined surface, and the tool usually breaks.",
+   "whyAr": "وده غالبًا بيكسر الـ tool."
+  }
+ ]
+}

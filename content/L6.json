@@ -1,0 +1,473 @@
+{
+ "id": "L6",
+ "titleEn": "Chip formation, types and control",
+ "titleAr": "تكوين الرايش وأنواعه والتحكم فيه",
+ "sheet": "Sheet 3 (part 2)",
+ "examNoteAr": "في فاينل 2025: مقارنة الـ 3 أنواع (سؤال 4)، وتعريف الـ groove chip breaker (سؤال 3)، و3 MCQ.",
+ "keyPoints": [
+  {
+   "en": "The metal is compressed, then sheared off, then slides along the rake face.",
+   "ar": "المعدن بيتشال على 3 مراحل: **Compressed** ثم **Sheared off** ثم **Sliding** على الـ rake face."
+  },
+  {
+   "en": "Seven steps: relative motion, contact, penetration, separation, sliding, deformation, friction.",
+   "ar": "7 خطوات: Relative motion, Contact, Penetration, Separation, Sliding, Deformation, Friction."
+  },
+  {
+   "en": "Primary shear zone: in front of the cutting point, caused by shear. Secondary: on the rake face, caused by friction.",
+   "ar": "**Primary zone** قدام السن وسببها shear. **Secondary zone** على الـ rake face وسببها friction."
+  },
+  {
+   "en": "Continuous: ductile, high speed, high rake. BUE: ductile, low speed, low rake. Discontinuous: brittle.",
+   "ar": "**Continuous:** ductile + سرعة عالية + rake عالي. **BUE:** ductile + سرعة قليلة + rake قليل. **Discontinuous:** brittle."
+  },
+  {
+   "en": "Heat sources: shear plane 60%, friction plane 30%, surface plane 10%.",
+   "ar": "الحرارة: A (shear) 60%، B (friction) 30%، C (surface) 10%."
+  },
+  {
+   "en": "Cutting speed has the most effect on temperature, so increase feed before speed.",
+   "ar": "السرعة أكتر متغير بيأثر على الحرارة، عشان كدا بنزود الـ feed قبل السرعة."
+  },
+  {
+   "en": "Chip breakers: obstruction type (welded, clamped) and groove type (step, groove).",
+   "ar": "Chip breakers: **Obstruction** (welded / clamped) و**Groove** (step / groove)."
+  }
+ ],
+ "figures": [
+  {
+   "id": "formation",
+   "titleEn": "How the chip forms",
+   "stepsAr": [
+    "Relative motion: الـ tool داخل على الشغلانة.",
+    "Contact وpenetration: إجهاد كبير قدام السن.",
+    "لما الإجهاد يعدي مقاومة المادة، يحصل slip على الـ shear plane.",
+    "الـ chip ينفصل ويتزحلق لفوق.",
+    "الـ chip مضغوط على الـ face فيطلع friction."
+   ]
+  },
+  {
+   "id": "zones",
+   "titleEn": "Shear zones and heat zones",
+   "stepsAr": [
+    "ارسم الشغلانة والـ chip والـ tool.",
+    "Primary (A): قدام السن، 60% من الحرارة.",
+    "Secondary (B): بين الـ chip والـ rake face، 30%.",
+    "Surface (C): بين الـ flank والسطح المتشغل، 10%."
+   ]
+  },
+  {
+   "id": "chips3",
+   "titleEn": "Types of chip",
+   "stepsAr": [
+    "Continuous: شريط متصل، وسطح كويس.",
+    "BUE: مادة ملحومة على السن، وسطح وحش.",
+    "Discontinuous: قطع صغيرة، وسطح fairly good."
+   ]
+  },
+  {
+   "id": "stress",
+   "titleEn": "Chip types on the stress-strain curve",
+   "stepsAr": [
+    "Curve 1: plastic flow كبير.",
+    "Curve 2: plastic flow متوسط قبل الشرخ.",
+    "Curve 3: بيوصل للكسر بدري، فشروخ عميقة.",
+    "Curve 4: elastic بس وبعدها كسر."
+   ]
+  },
+  {
+   "id": "breakers",
+   "titleEn": "Chip breakers",
+   "stepsAr": [
+    "Clamp: قطعة متثبتة فوق الـ face بتصد الـ chip.",
+    "Step: درجة متجلخة على طول الحافة.",
+    "Groove: مجرى ورا الحافة بيلف الـ chip."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "headingEn": "Comparison of chip types",
+   "headingAr": "مقارنة أنواع الـ chip (سؤال فاينل)",
+   "explanationEn": [
+    "Continuous chips need a **chip breaker**. To minimize BUE, use an effective coolant, a larger rake angle, a higher cutting speed and a thinner chip."
+   ],
+   "explanationAr": [
+    "علاج الـ continuous: **chip breaker**. علاج الـ BUE: coolant فعّال، rake أكبر، سرعة أعلى، chip أرفع."
+   ],
+   "table": [
+    [
+     "Item",
+     "Continuous",
+     "With BUE",
+     "Discontinuous"
+    ],
+    [
+     "Material",
+     "Ductile, low μ",
+     "Ductile, fairly high μ",
+     "Brittle (cast iron, bronze)"
+    ],
+    [
+     "Conditions",
+     "High speed and rake, low feed and DOC, good fluid",
+     "Lower speed, lower rake",
+     "Low rake, large DOC"
+    ],
+    [
+     "Surface finish",
+     "Good",
+     "Bad",
+     "Fairly good"
+    ],
+    [
+     "Drawbacks",
+     "Entanglement, unsafe, can damage the surface",
+     "Chatter, surface imperfections, rapid wear",
+     "Vibration (chatter), possible extra wear"
+    ]
+   ],
+   "trapEn": "One slide says continuous chips are most common to brittle material. This is a typing error: it means **dis**continuous chips.",
+   "trapAr": "في شريحة الـ discontinuous مكتوب \"continuous chips is most common to brittle\". ده خطأ كتابة، المقصود **dis**continuous."
+  },
+  {
+   "headingEn": "Effect of cutting speed (steel)",
+   "headingAr": "تأثير السرعة عند قطع الـ steel",
+   "explanationEn": [
+    "As the speed increases, the built-up edge heats up, softens and gradually disappears. It turns into the secondary shear zone."
+   ],
+   "explanationAr": [
+    "مع زيادة السرعة الـ BUE بيسخن ويلين ويختفي، ويتحول لـ secondary shear zone."
+   ],
+   "table": [
+    [
+     "Speed",
+     "Chip",
+     "Surface"
+    ],
+    [
+     "Below 2 m/min",
+     "Discontinuous",
+     "Scalloped"
+    ],
+    [
+     "7 m/min",
+     "Continuous, sliding",
+     "Low roughness"
+    ],
+    [
+     "20 m/min",
+     "Built-up edge",
+     "Fragments of BUE"
+    ],
+    [
+     "40 m/min",
+     "Secondary shear zone",
+     "Low roughness"
+    ]
+   ]
+  },
+  {
+   "headingEn": "Heat and shear angle",
+   "headingAr": "الحرارة والـ shear angle",
+   "explanationEn": [
+    "About 97% of the work of cutting becomes heat.",
+    "When the shear angle $φ$ increases, less heat is generated in the shear plane, because the plastic flow takes place over a shorter distance.",
+    "$φ = 45° + α/2 − β/2$",
+    "So $φ$ increases when friction ($β$) is reduced, or when the rake angle ($α$) is larger."
+   ],
+   "explanationAr": [
+    "97% من شغل القطع بيتحول لحرارة.",
+    "كل ما $φ$ تزيد، حرارة الـ shear plane تقل، لأن الـ plastic flow بيحصل على مسافة أقصر.",
+    "Merchant: $φ = 45° + α/2 − β/2$. يعني زود $φ$ بتقليل الاحتكاك ($β$) أو زيادة الـ rake ($α$)."
+   ]
+  }
+ ],
+ "sheetQuestions": [
+  {
+   "id": "l6-q1",
+   "questionEn": "What are the tool conditions to cut or shear off the metal causing the penetration process?",
+   "answerEn": [
+    "**Harder** than the work metal",
+    "**Shaped** so that its edge can be effective in cutting",
+    "**Strong** enough to resist cutting pressure",
+    "There is **movement** of the tool relative to the material, or vice versa"
+   ],
+   "explanationEn": "Harder, the right shape, strong, and moving.",
+   "explanationAr": "أصلب، شكله مناسب، قوي، وبيتحرك.",
+   "figures": []
+  },
+  {
+   "id": "l6-q2",
+   "questionEn": "Why is the study of chip formation important?",
+   "answerEn": [
+    "The effectiveness of metal cutting depends on the mechanics and geometry of chip formation.",
+    "There is a relationship between the shape of the chip and the tool life, surface finish and machining performance."
+   ],
+   "explanationEn": "The shape of the chip tells you whether the cutting is going well.",
+   "explanationAr": "شكل الـ chip بيقولك إذا كان القطع ماشي كويس.",
+   "figures": []
+  },
+  {
+   "id": "l6-q3",
+   "questionEn": "Explain in detail the steps of chip formation and support your answer with drawing sketches.",
+   "answerEn": [
+    "**Relative motion:** the work is clamped, and a wedge tool set to a depth of cut is forced to move.",
+    "**Contact:** heavy forces act on the crystals in front of the tool face.",
+    "**Penetration:** the material is sheared by the cutting edge, or torn loose by the bending chip.",
+    "**Separation:** maximum stress acts along the shear plane. When it exceeds the material strength, rupture or slippage forms the chip.",
+    "**Sliding:** the chip separates and moves up along the tool face.",
+    "**Deformation:** the crystals are elongated in a direction different from that of shear.",
+    "**Friction:** the chip is in compression against the tool face, so a frictional force develops."
+   ],
+   "explanationEn": "The lecture gives the last two steps in both orders, friction first or deformation first. Both are accepted.",
+   "explanationAr": "ترتيب آخر خطوتين اتكتب مرة friction الأول ومرة deformation، والاتنين مقبولين حسب المحاضرة.",
+   "figures": [
+    "formation"
+   ]
+  },
+  {
+   "id": "l6-q4",
+   "questionEn": "Make a comparison between continuous chips, continuous chips with BUE, and discontinuous chips in the following items: Workpiece material, Cutting conditions, and surface finish.",
+   "answerEn": [
+    {
+     "t": [
+      [
+       "Item",
+       "Continuous",
+       "With BUE",
+       "Discontinuous"
+      ],
+      [
+       "Workpiece material",
+       "Ductile, low coefficient of friction",
+       "Ductile, fairly high coefficient of friction",
+       "Brittle, or ductile with high friction"
+      ],
+      [
+       "Cutting conditions",
+       "High speed, high rake, low feed, low DOC, effective fluid",
+       "Lower speed, lower rake",
+       "Low rake, large DOC"
+      ],
+      [
+       "Surface finish",
+       "Good",
+       "Bad",
+       "Fairly good"
+      ],
+      [
+       "Disadvantages",
+       "Entanglement, operator safety, surface damage",
+       "Chatter, surface imperfections, rapid tool wear",
+       "Chatter, increased tool wear"
+      ]
+     ]
+    }
+   ],
+   "explanationEn": "Final 2025 added a row for disadvantages, so learn it.",
+   "explanationAr": "فاينل 2025 زوّد بند Disadvantages، فاحفظه.",
+   "figures": [
+    "chips3"
+   ]
+  },
+  {
+   "id": "l6-q5",
+   "questionEn": "In actual machining process, the deformation occurs in primary and secondary shear zones. Explain the difference between them in the locations and the reasons for formation.",
+   "answerEn": [
+    "**Primary:** a thin zone in front of the cutting point. The uncut layer is compressed, so shear stress develops. When it reaches the shear strength, yielding or slip takes place.",
+    "**Secondary:** along the rake face, between chip and tool. It results from **friction** as the chip slides, so the chip deforms further."
+   ],
+   "explanationEn": "Place: in front of the edge, or on the rake face. Cause: shear, or friction.",
+   "explanationAr": "المكان: قدام السن / على الـ rake face. السبب: shear / friction.",
+   "figures": [
+    "zones"
+   ]
+  },
+  {
+   "id": "l6-q6",
+   "questionEn": "What are the drawbacks of continuous chips and how to solve this problem?",
+   "answerEn": [
+    "Entanglement with the cutting tool (its path is obstructed)",
+    "Badly affects the safety of machine operators",
+    "Can damage the surface of the workpiece",
+    "**Solution:** break the chip at an appropriate length using **chip breakers**, while keeping a good surface finish"
+   ],
+   "explanationEn": "Tool, operator and surface: a long chip harms all three.",
+   "explanationAr": "Tool وoperator وsurface: 3 ضحايا للـ chip الطويل.",
+   "figures": []
+  },
+  {
+   "id": "l6-q7",
+   "questionEn": "What are the drawbacks of continuous chips with build-up edge and how to minimize their formation?",
+   "answerEn": [
+    "**Drawbacks:** chatter may result and the surface is not as smooth. The BUE welds to tool and work, then fractures away, causing surface imperfections and rapid tool wear.",
+    "**Minimize by:**",
+    [
+     "effective coolant and increased rake angles",
+     "increasing the cutting speed",
+     "reducing the chip thickness"
+    ],
+    "On many ductile materials it cannot be eliminated entirely."
+   ],
+   "explanationEn": "Reverse the conditions that form it: low speed and low rake angle, so increase both.",
+   "explanationAr": "عكس ظروف تكوينه: كان سرعة قليلة وrake قليل، فزوّدهم.",
+   "figures": []
+  },
+  {
+   "id": "l6-q8",
+   "questionEn": "What are the differences between continuous, segmented, elemental and discontinuous chips in terms of stress-strain curve?",
+   "answerEn": [
+    "**Curve 1, continuous:** large plastic flow.",
+    "**Curve 2, segmented:** much plastic flow before cracking, so the chip stays intact.",
+    "**Curve 3, elemental:** reaches the fracture limit (point Z) much earlier, with deep cracks at lower shear stress.",
+    "**Curve 4, discontinuous:** brittle materials undergo only elastic deformation."
+   ],
+   "explanationEn": "The shorter the curve, the more the chip breaks.",
+   "explanationAr": "كل ما المنحنى يقصر، الـ chip يتكسر أكتر.",
+   "figures": [
+    "stress"
+   ]
+  },
+  {
+   "id": "l6-q9",
+   "questionEn": "What is the meant by chip control and mention its important?",
+   "answerEn": [
+    "**Chip control:** breaking continuous chips in a controlled manner. The breaker curls and stresses the chip and encourages its fracture into short lengths.",
+    "**Importance:** operator safety and protection of the part and tools in high-rate turning. Long chips snarl about the work and machine, and their sharp edges and high tensile strength make removal difficult and hazardous.",
+    "Short chips handle well in chip disposal systems."
+   ],
+   "explanationEn": "The first reason is always safety.",
+   "explanationAr": "السبب الأول دايمًا safety.",
+   "figures": []
+  },
+  {
+   "id": "l6-q10",
+   "questionEn": "What are the common types of chips brakers? Explain your answer with sketch?",
+   "answerEn": [
+    "**Obstruction type (welded or clamped):** an obstruction of optimal height at a short distance from the cutting edge interrupts the chip and forces it to break.",
+    "**Groove type:**",
+    [
+     "**Groove:** built into the tool behind the cutting edge. It curls the chip to break it, or guides it against an obstruction. Its **depth depends on the feed** and increases slightly with it.",
+     "**Step:** a small flat ground on the tool face along the cutting edge. Its **width varies with feed and depth of cut**."
+    ]
+   ],
+   "explanationEn": "Final 2025 asked about the groove and how the cutting conditions affect its dimensions: depth with feed, and width with feed and depth of cut.",
+   "explanationAr": "فاينل 2025 سأل عن الـ groove وإزاي الـ cutting conditions بتأثر على أبعاده: depth مع الـ feed، وwidth مع الـ feed والـ DOC.",
+   "figures": [
+    "breakers"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "questionEn": "The cutting condition that helps in formation of continuous chips is",
+   "optionsEn": [
+    "High rake angle",
+    "High feed rate",
+    "High depth of cut",
+    "All of them"
+   ],
+   "correctIndex": 0,
+   "whyEn": "The feed and the depth of cut must also be low.",
+   "whyAr": "الـ feed والـ depth لازم يبقوا low.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "In which chip breaker type is an obstruction of optimal height placed at a short distance from the cutting edge?",
+   "optionsEn": [
+    "Clamp type",
+    "Groove type",
+    "Step type",
+    "None of them"
+   ],
+   "correctIndex": 0,
+   "whyEn": "The clamp type belongs to the obstruction family. Step and groove are the other family.",
+   "whyAr": "Clamp تبع الـ obstruction. الـ step والـ groove عائلة تانية.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "At which step of chip formation do the chips separate from the workpiece material and move up along the tool face?",
+   "optionsEn": [
+    "Relative motion",
+    "Sliding",
+    "Contact",
+    "Penetration"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Moving up along the tool face is the sliding step.",
+   "whyAr": "بيتحرك لفوق = sliding.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "During metal cutting, the cutting action takes place when the workpiece material is stronger than the cutting tool material",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "whyEn": "The tool must be harder than the workpiece.",
+   "whyAr": "لازم الـ tool يكون harder.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Increased rake angles and increased cutting speed can help in minimizing continuous chips with BUE",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "whyEn": "Together with an effective coolant.",
+   "whyAr": "مع coolant فعّال.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The secondary shear zone results from",
+   "optionsEn": [
+    "Shear in front of the tool",
+    "Friction between chip and tool",
+    "Flank rubbing",
+    "Chatter"
+   ],
+   "correctIndex": 1,
+   "whyEn": "It acts on the rake face as the chip slides.",
+   "whyAr": "على الـ rake face."
+  },
+  {
+   "questionEn": "Which cutting variable has the most effect on temperature?",
+   "optionsEn": [
+    "Feed",
+    "Depth of cut",
+    "Cutting speed",
+    "Nose radius"
+   ],
+   "correctIndex": 2,
+   "whyEn": "So increase the speed last.",
+   "whyAr": "عشان كدا بنسيبها آخر حاجة نزودها."
+  },
+  {
+   "questionEn": "The largest share of heat is generated at the",
+   "optionsEn": [
+    "Shear plane",
+    "Friction plane",
+    "Surface plane",
+    "Tool holder"
+   ],
+   "correctIndex": 0,
+   "whyEn": "About 60% of the heat is generated there.",
+   "whyAr": "حوالي 60%."
+  },
+  {
+   "questionEn": "When cutting steel at 20 m/min, the chip",
+   "optionsEn": [
+    "Is discontinuous",
+    "Forms with a built-up edge",
+    "Has no friction",
+    "Is elemental"
+   ],
+   "correctIndex": 1,
+   "whyEn": "The lecture figure on cutting speed shows a built-up edge at 20 m/min.",
+   "whyAr": "من شكل تأثير السرعة في L6."
+  }
+ ]
+}

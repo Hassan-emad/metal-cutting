@@ -1,0 +1,291 @@
+{
+ "id": "L8",
+ "titleEn": "Cutting tool life",
+ "titleAr": "عمر الـ tool ومعادلة Taylor",
+ "sheet": "Sheet 4 (Q5 to Q8)",
+ "examNoteAr": "مسألة Taylor في الشيت جت بنفس الأرقام في فاينل 2025 (سؤال 5).",
+ "keyPoints": [
+  {
+   "en": "Tool life is the criterion used to change or resharpen the tool. The most common measure is cutting time in minutes.",
+   "ar": "**Tool life:** المعيار اللي بنغيّر أو نسن الـ tool على أساسه. الأشهر: وقت القطع بالدقايق."
+  },
+  {
+   "en": "Wear curve: region I initial, region II steady-state (normal operation), region III accelerated.",
+   "ar": "منحنى الـ wear 3 مناطق: **I** initial، **II** steady-state (اشتغل هنا)، **III** accelerated (غيّر قبلها)."
+  },
+  {
+   "en": "Higher cutting speed reaches the permissible wear $VB_{Bc}$ sooner, so tool life is shorter.",
+   "ar": "سرعة أعلى = توصل لـ $VB_{Bc}$ أسرع = عمر أقل."
+  },
+  {
+   "en": "Taylor: $V_c T^n = C$. C is the cutting speed at $T = 1$ min.",
+   "ar": "Taylor: $V_c T^n = C$، و$C$ هي السرعة لما $T = 1$ min."
+  },
+  {
+   "en": "Two test points give $n$ by natural logarithms, then $C$.",
+   "ar": "نقطتين ← تجيب $n$ بالـ ln، وبعدها $C$."
+  },
+  {
+   "en": "Expanded: $V_c T^n f^a d^b = C$. Order of effect: speed, feed, depth.",
+   "ar": "Expanded: $V_c T^n f^a d^b = C$. التأثير بالترتيب: speed ثم feed ثم depth."
+  },
+  {
+   "en": "To increase metal removal: increase depth first, then feed, and speed last.",
+   "ar": "عشان تزود الإنتاج: زود **depth** الأول، بعده feed، وآخر حاجة speed."
+  }
+ ],
+ "figures": [
+  {
+   "id": "wearcurve",
+   "titleEn": "Normal tool wear curve",
+   "stepsAr": [
+    "المحاور: VB رأسي، والزمن أو طول القطع أفقي.",
+    "I: تآكل سريع في الأول لأن طبقة السطح متضررة من التصنيع أو السن.",
+    "II: معدل ثابت، ومنطقة الشغل الطبيعية.",
+    "III: تسارع مع قوى وحرارة واهتزاز.",
+    "اكتب أسماء المناطق."
+   ]
+  },
+  {
+   "id": "speeds",
+   "titleEn": "Wear curves at three speeds",
+   "stepsAr": [
+    "ارسم المحاور.",
+    "v1 أقل سرعة: أبطأ منحنى.",
+    "v2 أعلى.",
+    "v3 أعلى سرعة وأسرع تآكل.",
+    "خط أفقي عند VBBc المسموح.",
+    "نزّل من التقاطعات: T1 أكبر من T2 أكبر من T3."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "headingEn": "Finding n and C from two points",
+   "headingAr": "إزاي تجيب n وC من نقطتين",
+   "explanationEn": [
+    "Write Taylor’s equation for both points:",
+    "$V_1 T_1^n = V_2 T_2^n = C$",
+    "Take natural logarithms:",
+    "$ln V_1 + n ln T_1 = ln V_2 + n ln T_2$",
+    "Solve for $n$:",
+    "$n = ln(V_2/V_1) / ln(T_1/T_2)$",
+    "Substitute $n$ in either equation to find $C$. Then use:",
+    "$T = (C/V)^{1/n}$",
+    "$V = C / T^n$",
+    "Usual values of $n$: HSS 0.1 to 0.2, cemented carbides 0.2 to 0.5, ceramics 0.5 to 0.7."
+   ],
+   "explanationAr": [
+    "اكتب المعادلة مرتين: $V_1 T_1^n = V_2 T_2^n = C$",
+    "خد ln: $ln V_1 + n ln T_1 = ln V_2 + n ln T_2$",
+    "يبقى $n = ln(V_2/V_1) / ln(T_1/T_2)$",
+    "عوّض في أي معادلة وهات $C$.",
+    "بعدها: $T = (C/V)^{1/n}$ أو $V = C / T^n$.",
+    "قيم معتادة لـ $n$: HSS من 0.1 لـ 0.2، وcemented carbides من 0.2 لـ 0.5، وceramics من 0.5 لـ 0.7."
+   ],
+   "trapEn": "Do not round $n$ early. It is an exponent, so keep four decimal places.",
+   "trapAr": "ماتقربش $n$ بدري. خليها 4 أرقام عشرية في الآلة، لأنها أس."
+  },
+  {
+   "headingEn": "Tool life criteria (ISO 3685) and failure modes",
+   "headingAr": "ISO 3685 وأوضاع الفشل",
+   "explanationEn": [
+    "**Cemented carbides:** $VB_B = 0.3$ mm, or $VB_{B,max} = 0.6$ mm if the flank is irregularly worn, or $KT = 0.06 + 0.3 f$.",
+    "**HSS and ceramics:** catastrophic failure, or $VB_B = 0.3$ mm, or $VB_{B,max} = 0.6$ mm.",
+    "A tool can fail in three ways: **fracture** failure, **temperature** failure and **gradual wear**."
+   ],
+   "explanationAr": [
+    "Cemented carbides: $VB_B = 0.3$ mm، أو $VB_{B,max} = 0.6$ mm لو التآكل غير منتظم، أو $KT = 0.06 + 0.3 f$.",
+    "HSS وceramics: catastrophic failure، أو $VB_B = 0.3$، أو $VB_{B,max} = 0.6$.",
+    "3 أوضاع فشل: **Fracture**، **Temperature**، **Gradual wear**."
+   ]
+  }
+ ],
+ "sheetQuestions": [
+  {
+   "id": "l8-q1",
+   "questionEn": "Define tool life? And mention the different methods of measuring tool life?",
+   "answerEn": [
+    "**Tool life** is expressed as the criteria used to change the cutting tool or resharpen the cutting edge.",
+    "Measured by:",
+    [
+     "Actual cutting time to failure (most common)",
+     "Number of parts produced to failure",
+     "Volume of metal removed to failure",
+     "Length of work machined to failure"
+    ]
+   ],
+   "explanationEn": "For drills and taps, the number of holes is the most suitable measure.",
+   "explanationAr": "الـ drills والـ taps الأنسب ليهم عدد الخروم.",
+   "figures": []
+  },
+  {
+   "id": "l8-q2",
+   "questionEn": "Discuss the variables affecting tool life?",
+   "answerEn": [
+    "The tool (material and geometry)",
+    "Cutting parameters: speed (strongest), then feed, then depth of cut",
+    "Brand and condition of the cutting fluid",
+    "Work material: chemical composition, hardness, strength, toughness, homogeneity, inclusions",
+    "Machining operation (turning, drilling, milling)",
+    "Machine tool: stiffness, runout, maintenance",
+    "So it is nearly impossible to develop a universal tool life criterion."
+   ],
+   "explanationEn": "Follow the cutting path to remember them: tool, parameters, fluid, work, operation, machine.",
+   "explanationAr": "امشي مع مسار القطع: tool ← parameters ← fluid ← work ← operation ← machine.",
+   "figures": []
+  },
+  {
+   "id": "l8-q3",
+   "questionEn": "Discuss Taylor’s relationship for the cutting speed and tool life, and its extensions.",
+   "answerEn": [
+    "$V_c T^n = C$",
+    "Vc: cutting speed (m/min). T: tool life (min) to develop a certain flank wear VB. n: exponent. C: constant, equal to the speed at T = 1 min.",
+    "n and C are determined experimentally for each tool-workpiece combination.",
+    "**Expanded:** $V_c T^n f^a d^b = C$, because feed and depth of cut are also significant with carbides and other tool materials.",
+    "For HSS: n = 0.17, a = 0.77, b = 0.37.",
+    "Order of importance: speed, feed, depth. To increase metal removal, increase depth first, then feed, and speed last."
+   ],
+   "explanationEn": "Explain why depth comes first: it has the smallest exponent in the equation, so its effect on tool life is the smallest.",
+   "explanationAr": "اشرح ليه depth الأول: لأن أسها هو الأصغر، فتأثيرها على العمر هو الأقل.",
+   "figures": [
+    "speeds"
+   ]
+  },
+  {
+   "id": "l8-q4",
+   "questionEn": "A carbide tool was tested on a steel workpiece, and it was found that: The tool life is 60 min when the speed is 103 m/min. The tool life is 8 min when the speed is 213 m/min. What is the expected life for a velocity of 167 m/min? What is the velocity for 25 min of life?",
+   "answerEn": [
+    "$103 × 60^n = C$ and $213 × 8^n = C$",
+    "$n = ln(213/103) / ln(60/8) = 0.3606$",
+    "$C = 103 × 60^{0.3606} = 450.8$",
+    "$T = (450.8/167)^{1/0.3606} = 15.7 min$",
+    "$V = 450.8 / 25^{0.3606} = 141.2 m/min$"
+   ],
+   "explanationEn": "Check with logic: 167 is between the two speeds, so the life must be between 8 and 60 min.",
+   "explanationAr": "اتأكد بالمنطق: 167 بين السرعتين، فالعمر لازم بين 8 و60.",
+   "figures": []
+  },
+  {
+   "id": "l8-q5",
+   "questionEn": "Lecture example 1: Tool life equation parameters are given as n = 0.15 and C = 150. What circular velocity is found for a life of 60 minutes? If the diameter of the bar stock is 4 in., what rpm is expected?",
+   "answerEn": [
+    "$V = 150 / 60^{0.15} = 81.16$",
+    "If V is in ft/min: $N = 12 × 81.16 / (π × 4) = 77.5 rpm$",
+    "If V is in m/min: $N = 81.16 / (π × 0.1016) = 254 rpm$"
+   ],
+   "explanationEn": "The question gives no unit, so write your assumption clearly. The common solution assumes m/min.",
+   "explanationAr": "السؤال ماكتبش وحدة. اكتب فرضك بوضوح. الحل المتداول فرض m/min.",
+   "figures": []
+  },
+  {
+   "id": "l8-q6",
+   "questionEn": "Lecture example 2: A stainless-steel material can be machined by either high-speed steel or tungsten carbide tools. What is the velocity for 30 min of cutting for these two materials? What percent advantage will a 400 ft/min velocity provide with tungsten carbide for tool life? (HSS: C = 170, n = 0.08. WC: C = 400, n = 0.16)",
+   "answerEn": [
+    "HSS: $V = 170 / 30^{0.08} = 129.5 ft/min$",
+    "WC: $V = 400 / 30^{0.16} = 232.1 ft/min$",
+    "At the same 30 min life, carbide runs about 79% faster than HSS."
+   ],
+   "explanationEn": "The phrase \"percent advantage\" is not clear: at 400 ft/min the life of WC is only one minute. The 79% follows the common solution, so ask the lecturer if you can.",
+   "explanationAr": "صياغة \"percent advantage\" مش واضحة: عند 400 ft/min عمر الـ WC دقيقة واحدة بس. رقم 79% هو تفسير الحل المتداول، فاسأل الدكتورة لو تقدر.",
+   "figures": []
+  }
+ ],
+ "quiz": [
+  {
+   "questionEn": "Based on expanded Taylor’s formula, to increase material removal rate, it is preferable to increase first the depth of cut, then feed, and lastly the cutting speed",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "whyEn": "Start with the parameter that affects tool life least.",
+   "whyAr": "الأقل تأثيرًا على العمر الأول.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "In $V_c T^n = C$, C equals the cutting speed at",
+   "optionsEn": [
+    "T = 0",
+    "T = 1 min",
+    "T = 10 min",
+    "T = 60 min"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Put $T = 1$ in the equation: $V_c = C$.",
+   "whyAr": "عوّض بـ T = 1."
+  },
+  {
+   "questionEn": "The normal operating region of a cutting tool is",
+   "optionsEn": [
+    "Region I",
+    "Region II",
+    "Region III",
+    "Region N"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Region II is the steady-state region.",
+   "whyAr": "Steady-state."
+  },
+  {
+   "questionEn": "When the cutting speed increases, the tool life",
+   "optionsEn": [
+    "Increases",
+    "Decreases",
+    "Stays constant",
+    "Doubles"
+   ],
+   "correctIndex": 1,
+   "whyEn": "They are inversely related.",
+   "whyAr": "علاقة عكسية."
+  },
+  {
+   "questionEn": "The most common measure of tool life is",
+   "optionsEn": [
+    "Number of parts",
+    "Volume of metal removed",
+    "Actual cutting time to failure",
+    "Length of work"
+   ],
+   "correctIndex": 2,
+   "whyEn": "It is measured in minutes.",
+   "whyAr": "بالدقايق."
+  },
+  {
+   "questionEn": "The effective tool life criterion for regular flank wear in carbides is VBB =",
+   "optionsEn": [
+    "0.1 mm",
+    "0.3 mm",
+    "0.6 mm",
+    "1 mm"
+   ],
+   "correctIndex": 1,
+   "whyEn": "0.6 mm is the maximum value when the flank wear is irregular.",
+   "whyAr": "0.6 mm للـ maximum لما التآكل غير منتظم."
+  },
+  {
+   "questionEn": "Which tool material has the highest range of n?",
+   "optionsEn": [
+    "HSS",
+    "Cemented carbides",
+    "Ceramics",
+    "All equal"
+   ],
+   "correctIndex": 2,
+   "whyEn": "For ceramics $n$ is 0.5 to 0.7.",
+   "whyAr": "0.5 لـ 0.7."
+  },
+  {
+   "questionEn": "The ability of a material to retain hardness at high temperature is called",
+   "optionsEn": [
+    "Toughness",
+    "Hot (red) hardness",
+    "Stiffness",
+    "Ductility"
+   ],
+   "correctIndex": 1,
+   "whyEn": "It is related to temperature failure of the tool.",
+   "whyAr": "وده مرتبط بالـ temperature failure."
+  }
+ ]
+}

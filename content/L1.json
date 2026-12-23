@@ -1,0 +1,401 @@
+{
+ "id": "L1",
+ "titleEn": "Metal cutting operations",
+ "titleAr": "عمليات القطع والماكينات",
+ "sheet": "Sheet 1",
+ "examNoteAr": "في فاينل 2025: رسم 4 عمليات بالحركات وعدد الـ cutting edges (سؤال 3)، وكذا MCQ.",
+ "keyPoints": [
+  {
+   "en": "Machining removes material gradually. Cutting is narrower: a thin layer (the chip) is removed by a wedge-shaped tool.",
+   "ar": "**Machining** أي عملية بتشيل مادة بالتدريج. **Cutting** أضيق: طبقة رفيعة (chip) بتتشال بـ wedge-shaped tool."
+  },
+  {
+   "en": "For every operation ask: which part gives the cutting movement, which gives the feed, how many cutting edges, and what surface is produced.",
+   "ar": "اسأل في كل عملية 4 أسئلة: مين بيعمل الـ cutting movement؟ مين بيعمل الـ feed؟ كام cutting edge؟ السطح الناتج إيه؟"
+  },
+  {
+   "en": "Turning: the workpiece rotates and the tool feeds on the carriage.",
+   "ar": "**Turning:** الشغلانة بتلف والـ tool بيتحرك feed على الـ carriage."
+  },
+  {
+   "en": "Boring: the tool rotates. The lathe and the boring machine are kinematic inversions of each other.",
+   "ar": "**Boring:** العكس، الـ tool بيلف. عشان كدا الـ lathe والـ boring machine اسمهم kinematic inversions."
+  },
+  {
+   "en": "Shaping: the tool reciprocates. Planing: the workpiece reciprocates. Small work suits the shaper.",
+   "ar": "**Shaping:** الـ tool رايح جاي. **Planing:** الشغلانة رايحة جاية. فالصغير على الـ shaper والكبير على الـ planer."
+  },
+  {
+   "en": "Peripheral milling: surface parallel to the axis of rotation. Face milling: surface normal to it.",
+   "ar": "**Peripheral milling:** السطح موازي لمحور الدوران. **Face milling:** السطح عمودي عليه."
+  },
+  {
+   "en": "Drilling makes the hole. Reaming only finishes it.",
+   "ar": "**Drilling** بيفتح الخرم، **Reaming** بيشطّبه بس."
+  }
+ ],
+ "figures": [
+  {
+   "id": "mill2",
+   "titleEn": "Peripheral vs face milling",
+   "stepsAr": [
+    "Peripheral: المحور موازي للسطح، والقطع بمحيط الـ cutter.",
+    "Face: المحور عمودي على السطح، والقطع بوش الـ cutter."
+   ]
+  },
+  {
+   "id": "drillream",
+   "titleEn": "Drilling vs reaming",
+   "stepsAr": [
+    "Drilling: بيبدأ من مصمت، وبيشيل مادة كتير.",
+    "Reaming: الخرم موجود أصلًا، وبيتشال منه طبقة بسيطة.",
+    "الاتنين الـ tool بيلف وبينزل feed."
+   ]
+  },
+  {
+   "id": "shapeplan",
+   "titleEn": "Shaping vs planing",
+   "stepsAr": [
+    "Shaping: الـ tool بيعمل cutting stroke والشغلانة بتتغذى بالعرض.",
+    "Planing: الشغلانة بتعمل الـ stroke والـ tool بيتغذى بالعرض."
+   ]
+  },
+  {
+   "id": "turntypes",
+   "titleEn": "Turning operations",
+   "stepsAr": [
+    "Straight: قطر ثابت.",
+    "Taper: قطر بيتغير بميل.",
+    "Contour: شكل منحني.",
+    "Facing: تسوية الوش.",
+    "Shoulder facing: وش الكتف.",
+    "Parting: فصل القطعة."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "headingEn": "How machine tools differ",
+   "headingAr": "ليه بنفرّق بين الماكينات؟",
+   "explanationEn": [
+    "Machine tools differ in two ways only: the **number of cutting edges** they use, and **how the tool and the workpiece move** in relation to each other.",
+    "Single-point tools: turning, shaping, planing, boring. Multi-point tools: milling and drilling. Grinding uses a very large number of randomly oriented edges (geometrically undefined)."
+   ],
+   "explanationAr": [
+    "الماكينات بتختلف في حاجتين بس: **عدد الـ cutting edges** و**مين بيتحرك بالنسبة للتاني**.",
+    "**Single-point** (حافة واحدة): turning, shaping, planing, boring.",
+    "**Multi-point** (أكتر من حافة): milling, drilling (حافتين).",
+    "**Grinding**: عدد كبير جدًا من الحواف العشوائية (geometrically undefined)."
+   ],
+   "table": [
+    [
+     "Machine",
+     "Cutting movement",
+     "Feed movement",
+     "Cutting edges"
+    ],
+    [
+     "Lathe",
+     "Workpiece rotates",
+     "Tool and carriage",
+     "Single"
+    ],
+    [
+     "Boring machine",
+     "Tool rotates",
+     "Table",
+     "Single"
+    ],
+    [
+     "Planer",
+     "Table (work) traverses",
+     "Tool",
+     "Single"
+    ],
+    [
+     "Shaper",
+     "Tool traverses",
+     "Table",
+     "Single"
+    ],
+    [
+     "Milling",
+     "Tool rotates",
+     "Table",
+     "Multiple"
+    ],
+    [
+     "Drill press",
+     "Tool rotates",
+     "Tool",
+     "Two lips"
+    ],
+    [
+     "Cylindrical grinder",
+     "Wheel rotates",
+     "Table and/or tool",
+     "Many, random"
+    ]
+   ],
+   "trapEn": "In the shaper the **tool** reciprocates. In the planer the **table** with the workpiece reciprocates. True or false questions often swap the two.",
+   "trapAr": "في الـ shaper الـ **tool** هو اللي بيتردد، وفي الـ planer الـ **table** هي اللي بتتردد. الكلمتين دول بيتبدلوا في الـ True/False."
+  },
+  {
+   "headingEn": "Hole-making operations",
+   "headingAr": "عائلة الـ holes",
+   "explanationEn": [
+    "**Drilling:** the easiest way to make a hole in solid metal, with tolerances between IT 13 and IT 9.",
+    "**Core drilling:** enlarges holes. **Step drilling:** makes a hole of two or more diameters. **Boring:** enlarges a hole with higher accuracy and better surface finish than drilling.",
+    "**Counterboring:** enlarges a hole to a limited depth. **Countersinking:** produces an angular opening at the end of a hole. **Reaming:** gives accurate size and form, and a better surface finish than boring."
+   ],
+   "explanationAr": [
+    "**Drilling:** أسهل طريقة تفتح خرم، IT 13 لـ IT 9.",
+    "**Core drilling:** توسيع. **Step drilling:** قطرين أو أكتر. **Boring:** توسيع بدقة وسطح أحسن من الـ drilling.",
+    "**Counterboring:** توسيع لعمق محدود. **Countersinking:** فتحة بزاوية في أول الخرم. **Reaming:** مقاس دقيق وسطح أحسن من الـ boring."
+   ]
+  },
+  {
+   "headingEn": "Requirements for machine tool structures",
+   "headingAr": "متطلبات هيكل الماكينة",
+   "explanationEn": [
+    "**Rigidity**, with suitable shape, operator and part accessibility, easy chip removal and safety.",
+    "**Stiffness**, static and dynamic, for accuracy and precision.",
+    "**Stability**, to prevent machining chatter."
+   ],
+   "explanationAr": [
+    "ثلاث كلمات تفتكرهم: **Rigidity** (ومعاها shape, accessibility, chip removal, safety)، **Stiffness** (static + dynamic للدقة)، **Stability** (تمنع الـ chatter)."
+   ]
+  }
+ ],
+ "sheetQuestions": [
+  {
+   "id": "l1-q1",
+   "questionEn": "What is the main difference between peripheral and face milling? Illustrate your answer with the aid of sketch.",
+   "answerEn": [
+    "**Peripheral (plain or slab) milling:** generates a surface **parallel** to the axis of rotation of the cutter.",
+    "**Face milling:** generates a flat surface **normal** to the axis of rotation.",
+    "Both use a rotating cutter with multiple cutting edges."
+   ],
+   "explanationEn": "The only difference is the axis: parallel to the surface, or normal to it. Draw the axis dashed and write the word beside it.",
+   "explanationAr": "الفرق كله في المحور: موازي للسطح ولا عمودي عليه. ارسم المحور dashed واكتب الكلمة جنبه.",
+   "figures": [
+    "mill2"
+   ]
+  },
+  {
+   "id": "l1-q2",
+   "questionEn": "Mention different types of turning operations and represent them with sketches?",
+   "answerEn": [
+    "Straight (external / internal cylindrical) turning",
+    "Taper turning",
+    "Contour turning (2D complex shapes on NC lathes)",
+    "End facing and shoulder facing",
+    "Parting or cut-off",
+    "Threading"
+   ],
+   "explanationEn": "The feed arrow is what makes each drawing different, so do not forget it.",
+   "explanationAr": "سهم الـ feed هو اللي بيميز كل رسمة، ماتنساهوش.",
+   "figures": [
+    "turntypes"
+   ]
+  },
+  {
+   "id": "l1-q3",
+   "questionEn": "What is the main difference between drilling and reaming operation and represent that difference with sketch?",
+   "answerEn": [
+    "**Drilling:** the easiest way to **make** a hole in a solid metal, with tolerances between IT 13 and IT 9.",
+    "**Reaming:** a hole-**enlarging / finishing** process that removes minor material to give accurate size and form and a better surface finish than boring."
+   ],
+   "explanationEn": "Drilling makes the hole. Reaming finishes a hole that already exists.",
+   "explanationAr": "Drilling بيعمل الخرم، وReaming بيشطّب خرم موجود.",
+   "figures": [
+    "drillream"
+   ]
+  },
+  {
+   "id": "l1-q4",
+   "questionEn": "What are the differences between machine tools? And what are the important requirements for machine tool structure?",
+   "answerEn": [
+    "Machine tools differ in:",
+    [
+     "The **number of cutting edges** they employ",
+     "The way the **tool and workpiece move** in relation to each other. The tool moves in drill presses, boring, milling, shapers and grinders. The workpiece moves in planers and lathes."
+    ],
+    "Requirements for the structure:",
+    [
+     "Rigidity, shape, operator and part accessibility, ease of chip removal, and safety",
+     "Static and dynamic stiffness for accuracy and precision",
+     "Stability to prevent machining chatter"
+    ]
+   ],
+   "explanationEn": "Divide the answer into two clear parts. Each part has marks.",
+   "explanationAr": "قسّم الإجابة جزئين واضحين، كل جزء عليه درجة.",
+   "figures": []
+  },
+  {
+   "id": "l1-q5",
+   "questionEn": "Sketch the following processes (Drilling, Turning, Milling, Boring and Grinding) and illustrate the relative motion between cutting tool and workpiece, the feed, the cutting speed and the number of cutting edges.",
+   "answerEn": [
+    {
+     "t": [
+      [
+       "Process",
+       "Cutting speed",
+       "Feed",
+       "Cutting edges"
+      ],
+      [
+       "Drilling",
+       "Drill rotates",
+       "Drill, axially",
+       "Two lips"
+      ],
+      [
+       "Turning",
+       "Workpiece rotates",
+       "Tool, along the axis",
+       "Single point"
+      ],
+      [
+       "Milling",
+       "Cutter rotates",
+       "Workpiece (table)",
+       "Multiple teeth"
+      ],
+      [
+       "Boring",
+       "Tool rotates",
+       "Table (work), relative axial feed",
+       "Single point"
+      ],
+      [
+       "Grinding",
+       "Wheel rotates",
+       "Workpiece / table",
+       "Many, undefined"
+      ]
+     ]
+    }
+   ],
+   "explanationEn": "This came in Final 2025, with shaping instead of boring and grinding. The motions are from the table in L1. The two lips of the drill are known from its shape: the lecture does not state the number.",
+   "explanationAr": "ده جه في فاينل 2025 (مع shaping بدل boring وgrinding). الحركة من جدول L1. في الـ drilling، رقم الحافتين معروف من شكل البنطة، والمحاضرة مش كاتباه صراحة.",
+   "figures": [
+    "op-drilling",
+    "op-turning",
+    "op-milling",
+    "op-boring",
+    "op-grinding"
+   ]
+  },
+  {
+   "id": "l1-q6",
+   "questionEn": "Explain the difference between the shaping and the planing operations with the aid of sketching.",
+   "answerEn": [
+    "**Shaping:** the single-point tool **reciprocates**, and the workpiece feeds laterally. Better for **small** workpieces.",
+    "**Planing:** the workpiece (table) **reciprocates**, and the tool feeds laterally. Used for larger workpieces.",
+    "The kinematic relationship is reversed, but the cutting action principle is identical."
+   ],
+   "explanationEn": "Moving a very heavy part back and forth on a large table: that is the planer.",
+   "explanationAr": "تخيل تحريك قطعة تقيلة جدًا رايح جاي على table كبيرة: ده الـ planer.",
+   "figures": [
+    "shapeplan"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "questionEn": "During turning operation, the feed movement comes from",
+   "optionsEn": [
+    "Spindle",
+    "Headstock",
+    "Carriage",
+    "Tailstock"
+   ],
+   "correctIndex": 2,
+   "whyEn": "The spindle gives the rotation (cutting speed). The carriage moves the tool.",
+   "whyAr": "الـ spindle بيدي الدوران (cutting speed). الـ carriage هي اللي بتمشي بالـ tool.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "During shaping, the cutting tool reciprocates while the workpiece feeds laterally",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "whyEn": "In shaping the tool reciprocates. In planing the workpiece does.",
+   "whyAr": "صح. لو قال planing تبقى غلط.",
+   "source": "Midterm 2026"
+  },
+  {
+   "questionEn": "In which milling process is the axis of rotation normal to the flat surface of the workpiece?",
+   "optionsEn": [
+    "Slab milling",
+    "Side milling",
+    "Face milling",
+    "Form milling"
+   ],
+   "correctIndex": 2,
+   "whyEn": "In face milling the axis is normal to the machined surface.",
+   "whyAr": "Face = المحور عمودي على السطح.",
+   "source": "Midterm 2026"
+  },
+  {
+   "questionEn": "A smaller workpiece is more efficiently machined on the shaper than on the planer",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "whyEn": "The planer moves the workpiece itself, so it suits large work.",
+   "whyAr": "الـ planer بيحرك الشغلانة نفسها، فمناسب للكبير.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The lathe and the boring machine are",
+   "optionsEn": [
+    "The same machine",
+    "Kinematic inversions of each other",
+    "Both multi-point machines",
+    "Both with a rotating workpiece"
+   ],
+   "correctIndex": 1,
+   "whyEn": "In the lathe the workpiece rotates. In boring the tool rotates.",
+   "whyAr": "في الـ lathe الشغلانة بتلف، وفي الـ boring الـ tool بيلف."
+  },
+  {
+   "questionEn": "Enlarging a hole to a limited depth is called",
+   "optionsEn": [
+    "Countersinking",
+    "Counterboring",
+    "Core drilling",
+    "Reaming"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Countersinking makes an angular opening, not a larger hole to a limited depth.",
+   "whyAr": "Countersinking بيعمل فتحة بزاوية، مش توسيع لعمق."
+  },
+  {
+   "questionEn": "Grinding uses cutting edges that are geometrically",
+   "optionsEn": [
+    "Defined",
+    "Undefined",
+    "Single",
+    "Parallel"
+   ],
+   "correctIndex": 1,
+   "whyEn": "The grains have random shapes and orientations.",
+   "whyAr": "الحبيبات شكلها واتجاهها عشوائي."
+  },
+  {
+   "questionEn": "Reaming gives a better surface finish than boring",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 0,
+   "whyEn": "The lecture states it: reaming gives a better finish than boring.",
+   "whyAr": "مكتوبة نصًا في L1."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "final-2025",
+ "title": "Final 2025",
+ "date": "December 2025",
+ "minutes": 180,
+ "points": 90,
+ "course": "Theory of Metal Cutting (DPE 321)",
+ "note": "Quiz references are chapter-index, zero based. Written references are ids in content/exam-2025.json.",
+ "parts": [
+  {
+   "title": "Question 1",
+   "points": 20,
+   "objectiveFrom": [
+    "L1-0",
+    "L2-1",
+    "L2-0",
+    "L4-0",
+    "L4-1",
+    "L4-2",
+    "L4-3",
+    "L5-0",
+    "L5-1",
+    "L5-2",
+    "L6-0",
+    "L6-1",
+    "L6-2",
+    "L7-0",
+    "L7-1",
+    "L7-2",
+    "L7-3",
+    "L9-0",
+    "L9-1",
+    "L9-2"
+   ],
+   "inferredRefs": [
+    "L4-3"
+   ]
+  },
+  {
+   "title": "Question 2: true or false",
+   "points": 10,
+   "objectiveFrom": [
+    "L1-3",
+    "L2-4",
+    "L4-4",
+    "L5-3",
+    "L5-4",
+    "L6-3",
+    "L6-4",
+    "L7-4",
+    "L8-0"
+   ],
+   "unsettled": [
+    {
+     "n": 10,
+     "questionEn": "Semi-synthetic fluid provides better rust prevention than soluble oil.",
+     "noteEn": "The lecture does not settle this. L9 gives better rust prevention for semi-synthetic fluid, but it compares it with synthetic fluid. Ask the lecturer.",
+     "noteAr": "المحاضرة مش حاسمة: بتقارن الـ semi-synthetic بالـ synthetic مش بالـ soluble oil. اسأل الدكتورة."
+    }
+   ]
+  },
+  {
+   "title": "Question 3",
+   "points": 20,
+   "writtenFrom": [
+    "Q3-1",
+    "Q3-2a",
+    "Q3-2b",
+    "Q3-2c",
+    "Q3-2d",
+    "Q3-3"
+   ]
+  },
+  {
+   "title": "Question 4",
+   "points": 20,
+   "writtenFrom": [
+    "Q4-1",
+    "Q4-2",
+    "Q4-3",
+    "Q4-4"
+   ]
+  },
+  {
+   "title": "Question 5",
+   "points": 20,
+   "writtenFrom": [
+    "Q5-1",
+    "Q5-2i",
+    "Q5-2ii",
+    "Q5-3",
+    "Q5-4"
+   ]
+  }
+ ]
+}

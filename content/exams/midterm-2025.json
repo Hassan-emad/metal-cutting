@@ -1,0 +1,446 @@
+{
+ "id": "midterm-2025",
+ "title": "Midterm 2025",
+ "date": "November 2025",
+ "minutes": 90,
+ "points": 50,
+ "course": "Theory of Metal Cutting (DPE 321)",
+ "parts": [
+  {
+   "title": "Question 1",
+   "points": 15,
+   "objective": [
+    {
+     "questionEn": "Which one of these operations is used to produce an angular opening into the end of a hole?",
+     "optionsEn": [
+      "Step drilling",
+      "Counterboring",
+      "Countersinking",
+      "Reaming"
+     ],
+     "correctIndex": 2,
+     "whyEn": "Countersinking (chamfering) makes an angular opening at the end of a hole.",
+     "whyAr": "الـ countersinking هو اللي بيعمل فتحة مايلة في آخر الخرم.",
+     "lecture": "L1-04"
+    },
+    {
+     "questionEn": "In which one of these machine tools is the table used for feed movement?",
+     "optionsEn": [
+      "Boring machine",
+      "Horizontal milling",
+      "Shaper",
+      "All of them"
+     ],
+     "correctIndex": 3,
+     "whyEn": "Table 7.1 in the lecture gives the table as the feed movement of the boring machine, the shaper and horizontal milling.",
+     "whyAr": "جدول 7.1 في المحاضرة كاتب إن الـ feed movement في التلاتة هو الـ table.",
+     "lecture": "L1-11"
+    },
+    {
+     "questionEn": "Machine frames that have high damping capacity are made of",
+     "optionsEn": [
+      "Gray cast iron",
+      "Cast steel",
+      "Aluminum",
+      "Ceramics"
+     ],
+     "correctIndex": 0,
+     "whyEn": "Gray cast iron has a high damping capacity. Cast steel is chosen for **impact** loads.",
+     "whyAr": "damping يعني gray cast iron. لو قال impact loads تبقى cast steel.",
+     "lecture": "L2-06"
+    },
+    {
+     "questionEn": "The depth of cut is ........ the chip thickness",
+     "optionsEn": [
+      "Larger than",
+      "Smaller than",
+      "The same as",
+      "Not affected by"
+     ],
+     "correctIndex": 1,
+     "whyEn": "$t_c > t$, so $r < 1$.",
+     "whyAr": "الـ chip دايمًا أتخن من الـ depth of cut.",
+     "lecture": "L4-11"
+    },
+    {
+     "questionEn": "The fixture that is used to hold a hollow cylindrical workpiece without accurate hole dimension is",
+     "optionsEn": [
+      "Centers",
+      "Solid mandrel",
+      "Expanding mandrel",
+      "Faceplate"
+     ],
+     "correctIndex": 2,
+     "whyEn": "Expanding mandrels hold work whose holes are not accurate. A solid mandrel needs an accurate hole.",
+     "whyAr": "الخرم مش دقيق يبقى expanding mandrel. الـ solid محتاج خرم مظبوط.",
+     "lecture": "L2-19"
+    },
+    {
+     "questionEn": "The photo illustrates the basic elements of a machine tool. Element No. 1 is",
+     "optionsEn": [
+      "Headstock",
+      "Workpiece",
+      "Column",
+      "Base"
+     ],
+     "correctIndex": 2,
+     "whyEn": "No. 1 is the vertical column that supports and guides the headstock.",
+     "whyAr": "رقم 1 هو العمود الواقف اللي الـ headstock بيتحرك عليه.",
+     "lecture": "L2-02",
+     "figure": "machine"
+    },
+    {
+     "questionEn": "This photo represents which machine tool type?",
+     "optionsEn": [
+      "Table machine",
+      "Floor machine",
+      "Planer machine",
+      "Multiple head machine"
+     ],
+     "correctIndex": 0,
+     "whyEn": "The photo is a table-type horizontal boring machine: it has a table and a saddle, and the workpiece is on the table.",
+     "whyAr": "الشغلانة محطوطة على table وتحتها saddle، يبقى دي table machine.",
+     "lecture": "L2-04",
+     "figure": "machine"
+    },
+    {
+     "questionEn": "Element No. 2 in the previous photo is used to",
+     "optionsEn": [
+      "Guide the headstock",
+      "Support and feed the workpiece",
+      "Control the feed and speed of the cutting tool",
+      "Support the cross slide"
+     ],
+     "correctIndex": 2,
+     "whyEn": "No. 2 is the headstock. It drives and feeds the cutting tool.",
+     "whyAr": "رقم 2 هو الـ headstock: بيدوّر الـ tool وبيعملها feed.",
+     "lecture": "L2-08",
+     "figure": "machine"
+    },
+    {
+     "questionEn": "In the previous photo, the counterweight system is used in element",
+     "optionsEn": [
+      "No. 1",
+      "No. 3",
+      "No. 5",
+      "No. 7"
+     ],
+     "correctIndex": 0,
+     "whyEn": "The counterweight is hidden inside the column (No. 1) and balances the heavy headstock.",
+     "whyAr": "الـ counterweight مستخبي جوه الـ column، يعني رقم 1.",
+     "lecture": "L2-09",
+     "figure": "machine"
+    },
+    {
+     "questionEn": "The resultant cutting speed angle is the angle between the direction of",
+     "optionsEn": [
+      "Primary and feed motions",
+      "Primary and resultant motions",
+      "Feed and resultant motions",
+      "Primary and feed motions (printed again on the paper)"
+     ],
+     "correctIndex": 1,
+     "whyEn": "It is called $η$. It is usually very small.",
+     "whyAr": "اسمها $η$، بين اتجاه الـ primary motion والـ resultant motion، وبتبقى صغيرة جدًا.",
+     "lecture": "L5-03"
+    },
+    {
+     "questionEn": "The direction of chip flow is defined by",
+     "optionsEn": [
+      "Flank angle",
+      "Minor cutting-edge angle",
+      "Wedge angle",
+      "Inclination angle"
+     ],
+     "correctIndex": 3,
+     "whyEn": "It is defined by the inclination angle $λ_s$, together with the cutting edge angle $κ_r$. Positive: the chip flows to the left. Negative: to the right.",
+     "whyAr": "اتجاه الـ chip بيحدده الـ inclination angle: موجب شمال، سالب يمين.",
+     "lecture": "L5-18"
+    },
+    {
+     "questionEn": "The normal force in a cutting tool with positive rake angle is much higher than with negative rake angle.",
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "correctIndex": 1,
+     "whyEn": "It is the opposite: the normal force is greater with a **negative** rake angle.",
+     "whyAr": "العكس: الـ negative rake هو اللي الـ normal force بتاعته أكبر.",
+     "lecture": "L5-16"
+    },
+    {
+     "questionEn": "The increase in the approach angle reduces the feed rate, thus reducing the productivity.",
+     "optionsEn": [
+      "True",
+      "False"
+     ],
+     "correctIndex": 1,
+     "whyEn": "Increasing the approach angle allows a **higher** feed. In milling, 45° allows 1.4 times the feed.",
+     "whyAr": "العكس: زيادة الـ approach angle بتسمح بـ feed أعلى، يعني إنتاجية أعلى.",
+     "lecture": "L5-04"
+    },
+    {
+     "questionEn": "In turning operation, the cutting force works in the direction resisting",
+     "optionsEn": [
+      "The cutting speed",
+      "The feed rate",
+      "The depth of cut",
+      "None of them"
+     ],
+     "correctIndex": 0,
+     "whyEn": "$F_c$ is along the direction of the cutting speed. The axial (feed) force is the one that resists the feed.",
+     "whyAr": "الـ cutting force مع خط الـ cutting speed. اللي بتقاوم الـ feed هي الـ axial force.",
+     "lecture": "L4-09"
+    },
+    {
+     "questionEn": "At which step of chip formation do the chips get separated from the workpiece material and move up along the tool face?",
+     "optionsEn": [
+      "Relative motion",
+      "Penetration",
+      "Contact",
+      "Sliding"
+     ],
+     "correctIndex": 3,
+     "whyEn": "Sliding: the chip separates and moves up along the tool face.",
+     "whyAr": "خطوة الـ sliding: الـ chip بينفصل ويطلع على وش الـ tool.",
+     "lecture": "L6-05"
+    }
+   ]
+  },
+  {
+   "title": "Question 2",
+   "points": 10,
+   "written": [
+    {
+     "id": "Q2-a1",
+     "questionEn": "What is the main difference between peripheral and face milling operations? Illustrate with a sketch.",
+     "answerFrom": [
+      "l1-q1"
+     ],
+     "figures": [
+      "mill2"
+     ]
+    },
+    {
+     "id": "Q2-a2",
+     "questionEn": "What is the main difference between primary and secondary shear zones? Illustrate with a sketch.",
+     "answerFrom": [
+      "l6-q5"
+     ],
+     "figures": [
+      "zones"
+     ]
+    },
+    {
+     "id": "Q2-a3",
+     "questionEn": "What is the main difference between obstruction and groove types of chip breaker? Illustrate with a sketch.",
+     "figures": [
+      "breakers"
+     ],
+     "answerEn": [
+      {
+       "t": [
+        [
+         "Item",
+         "Obstruction type",
+         "Groove type"
+        ],
+        [
+         "How it is made",
+         "A separate piece, welded, screwed or clamped on the tool face",
+         "A groove built into the tool when it is made"
+        ],
+        [
+         "Place",
+         "At a short distance from the cutting edge",
+         "Behind the cutting edge"
+        ],
+        [
+         "How it works",
+         "Interrupts the chip and forces it to break",
+         "Curls the chip so it breaks, or guides it against an obstruction"
+        ],
+        [
+         "Dimensions",
+         "An optimal height",
+         "Depth increases slightly with the feed"
+        ],
+        [
+         "Used in",
+         "Turning",
+         "Almost all modern inserts"
+        ]
+       ]
+      }
+     ],
+     "explanationAr": "الفرق الأساسي: الـ obstruction حتة متركبة على الـ tool بتقف قدام الـ chip، والـ groove مجرى محفور في الـ tool نفسها بيلف الـ chip لحد ما ينكسر."
+    },
+    {
+     "id": "Q2-b",
+     "questionEn": "Make a comparison between welded and cast frames in the machine tool fabrication.",
+     "answerEn": [
+      {
+       "t": [
+        [
+         "Item",
+         "Welded (fabricated)",
+         "Cast"
+        ],
+        [
+         "Weight",
+         "Up to 25% lighter",
+         "Heavier. The weight helps absorb loads in heavy-duty machines"
+        ],
+        [
+         "Vibration",
+         "Absorbs less",
+         "Gray cast iron absorbs vibration better"
+        ],
+        [
+         "Material",
+         "Different steels can be used in one frame",
+         "One homogeneous material, so chemical reactions are negligible"
+        ],
+        [
+         "Changing the design",
+         "Less costly: no patterns or cores",
+         "Needs new patterns and cores"
+        ],
+        [
+         "Repair and errors",
+         "Easier to repair and correct",
+         "Harder"
+        ],
+        [
+         "Best for",
+         "Adding material near the stress zones",
+         "Complex shapes and high production rates"
+        ]
+       ]
+      }
+     ],
+     "explanationAr": "دي مقارنة معمولة من مميزات وعيوب الـ fabricated frame في المحاضرة. لو السؤال طالب 3 بنود اكتب: الوزن، الـ vibration، تكلفة تغيير التصميم.",
+     "figures": []
+    }
+   ]
+  },
+  {
+   "title": "Question 3",
+   "points": 10,
+   "written": [
+    {
+     "id": "Q3-a",
+     "questionEn": "Make a detailed comparison between orthogonal cutting and oblique cutting (at least four differences) and illustrate the force components on a sketch for each.",
+     "answerFrom": [
+      "l4-q2",
+      "l4-q3"
+     ],
+     "figures": [
+      "ortho",
+      "turnforces"
+     ]
+    },
+    {
+     "id": "Q3-b",
+     "questionEn": "A machine tool is machining a steel block where the length of the cut is 6 in., and the chip is straightened to 5.2 in. The rake angle of the tool is 20°. Cutting speed = 75 ft/min, depth of cut = 0.010 in., horizontal and vertical cutting force = 925 and 320 lb. Find the coefficient of friction, chip ratio, thickness of the chip, shear plane angle, velocity of the chip along the tool face and the velocity along the shear plane. Find the horsepower at the spindle and at the motor if the efficiency is 65%.",
+     "answerEn": [
+      "$F = F_t cos α + F_c sin α = 320 cos 20° + 925 sin 20° = 617.1 lb$",
+      "$N = F_c cos α − F_t sin α = 925 cos 20° − 320 sin 20° = 759.8 lb$",
+      "$μ = F / N = 617.1 / 759.8 = 0.812$",
+      "$r = L_c / L = 5.2 / 6 = 0.8667$",
+      "$t_c = t / r = 0.010 / 0.8667 = 0.0115 in$",
+      "$tan φ = r cos α / (1 − r sin α) = 1.1575$, so $φ = 49.18°$",
+      "$v_f = r v_c = 0.8667 × 75 = 65.0 ft/min$",
+      "$v_s = v_c cos α / cos(φ − α) = 75 cos 20° / cos(49.18° − 20°) = 80.72 ft/min$",
+      "$HP_s = F_c v_c / 33000 = 925 × 75 / 33000 = 2.102 hp$",
+      "$HP_m = HP_s / E = 2.102 / 0.65 = 3.234 hp$"
+     ],
+     "explanationAr": "الترتيب ثابت: F و N ثم μ، بعدها r و tc و φ، بعدها السرعات، وآخر حاجة الـ horsepower. خد بالك إن N فيها ناقص، والأفقي هو $F_c$ والرأسي هو $F_t$.",
+     "figures": [],
+     "given": {
+      "al": 20,
+      "Fc": 925,
+      "Ft": 320,
+      "L": 6,
+      "Lc": 5.2,
+      "vc": 75,
+      "t": 0.01,
+      "E": 0.65
+     }
+    }
+   ]
+  },
+  {
+   "title": "Question 4",
+   "points": 15,
+   "written": [
+    {
+     "id": "Q4-a",
+     "questionEn": "Define: working plane, tool back plane, tool cutting edge plane, approach angle, cutting-edge angle. Draw a single point cutting tool and illustrate the definitions on the drawing.",
+     "figures": [
+      "refplane"
+     ],
+     "answerEn": [
+      "**Working plane $P_f$:** perpendicular to the reference plane $P_r$ and contains the assumed direction of feed motion.",
+      "**Tool back plane $P_p$:** perpendicular to $P_r$ and $P_f$.",
+      "**Tool cutting edge plane $P_s$:** perpendicular to $P_r$ and contains the major cutting edge (1-2).",
+      "**Approach angle Ψ:** the acute angle that $P_s$ makes with $P_p$, measured in $P_r$.",
+      "**Cutting-edge angle $κ_r$:** the acute angle that $P_s$ makes with $P_f$, measured in $P_r$.",
+      "So $κ_r + Ψ = 90°$."
+     ],
+     "explanationAr": "كل المستويات عمودية على $P_r$. الـ $P_f$ فيه الـ feed، والـ $P_s$ فيه الحد القاطع، والـ $P_p$ عمودي على الاتنين $P_r$ و $P_f$. اكتب الأسماء كلها على رسمة واحدة من فوق."
+    },
+    {
+     "id": "Q4-b1",
+     "questionEn": "Discuss the direct effect of the tool geometry in the machining operation.",
+     "answerFrom": [
+      "l5-q2"
+     ],
+     "figures": []
+    },
+    {
+     "id": "Q4-b2",
+     "questionEn": "Discuss the effect of changing (increasing and decreasing) the rake angle in the cutting operations.",
+     "answerEn": [
+      "**Increasing the rake angle (more positive):**",
+      [
+       "(+) less horsepower, lower cutting force and lower tool-chip temperature",
+       "(−) weaker cutting wedge: the normal force bends the tip, so it can chip",
+       "(−) smaller tool-chip contact area, so the normal force moves closer to the cutting edge",
+       "(−) the hottest region moves toward the cutting edge, so tool life falls"
+      ],
+      "**Decreasing the rake angle (toward negative):**",
+      [
+       "(+) the normal force compresses the tool, so the cutting edge is much stronger",
+       "(−) greater normal force, cutting force and power"
+      ]
+     ],
+     "explanationAr": "زيادة الـ rake بتسهّل القطع وبتقلل القوة، بس بتضعف طرف الـ tool. السالب عكسه: الطرف أقوى بس القوة أعلى.",
+     "figures": [
+      "rake2"
+     ]
+    },
+    {
+     "id": "Q4-c",
+     "questionEn": "The continuous chip could be generated in the machining operation. Mention in detail the steps of chip formation, the cutting conditions and the workpiece material in the case of continuous chip. Explain with a sketch.",
+     "answerFrom": [
+      "l6-q3"
+     ],
+     "answerMore": [
+      "**Continuous chip**",
+      [
+       "**Workpiece material:** ductile, with a low coefficient of friction",
+       "**Cutting conditions:** high cutting speed, high rake angle, low feed, low depth of cut, effective cutting fluid",
+       "**Result:** good surface finish"
+      ]
+     ],
+     "explanationAr": "السؤال ده جزئين: خطوات تكوين الـ chip السبعة، وبعدها ظروف الـ continuous chip. متنساش الجزء التاني.",
+     "figures": [
+      "formation",
+      "chips3"
+     ]
+    }
+   ]
+  }
+ ]
+}

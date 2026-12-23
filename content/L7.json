@@ -1,0 +1,321 @@
+{
+ "id": "L7",
+ "titleEn": "Cutting tool wear",
+ "titleAr": "تآكل الـ tool",
+ "sheet": "Sheet 4 (Q1 to Q4)",
+ "examNoteAr": "في فاينل 2025: عرّف oxidation وdiffusion وadhesion، وارسم 4 أنواع wear على الأقل بأسبابهم (سؤال 5).",
+ "keyPoints": [
+  {
+   "en": "A mechanism is why the tool wears (abrasion, diffusion). A type is the form and place of wear (flank, crater).",
+   "ar": "فرّق بين الاتنين: **Mechanism** = ليه بيتآكل (abrasion, diffusion...). **Type** = شكل ومكان التآكل (flank, crater...)."
+  },
+  {
+   "en": "Crater wear is on the rake face from chip contact. Its depth is KT.",
+   "ar": "**Crater:** على الـ rake face من احتكاك الـ chip. بنقيس عمقه **KT**."
+  },
+  {
+   "en": "Flank wear is on the flank face from workpiece contact. Its width is VB.",
+   "ar": "**Flank:** على الـ flank face من احتكاك الشغلانة. بنقيس عرضه **VB**."
+  },
+  {
+   "en": "Oxidation occurs at about 800 °C and causes depth-of-cut notch wear.",
+   "ar": "**Oxidation** حوالي 800 °C وبتعمل **notch wear** عند خط الـ depth of cut."
+  },
+  {
+   "en": "Diffusion: atoms migrate between chip and tool at high temperature.",
+   "ar": "**Diffusion:** ذرات بتهاجر بين الـ chip والـ tool لما الحرارة تعلى."
+  },
+  {
+   "en": "Adhesion: pressure welding, then a particle is ripped out of the tool.",
+   "ar": "**Adhesion:** لحام بالضغط وبعدها ينزع حتة من الـ tool."
+  },
+  {
+   "en": "Fatigue: cyclic heating and cooling in interrupted cutting gives cracks perpendicular to the edge.",
+   "ar": "**Fatigue:** تسخين وتبريد متكرر في الـ interrupted cutting، فيطلع شروخ عمودية على الحافة."
+  }
+ ],
+ "figures": [
+  {
+   "id": "wearmap",
+   "titleEn": "Where wear happens on the tool",
+   "stepsAr": [
+    "ارسم سن الـ tool: rake face فوق، وflank face من الجنب.",
+    "Crater: حفرة على الـ rake face.",
+    "Flank wear: شريط تحت الحافة على الـ flank.",
+    "Notch: عند نهاية الـ depth of cut.",
+    "Nose: تشوه لدن عند السن."
+   ]
+  },
+  {
+   "id": "wearsec",
+   "titleEn": "How we measure KT and VB",
+   "stepsAr": [
+    "مقطع في الـ crater، والخط المتقطع هو السطح الأصلي.",
+    "KT: أقصى عمق للحفرة.",
+    "على الـ flank: VBB متوسط عرض التآكل.",
+    "المناطق: C عند السن، B الجزء المستقيم المنتظم، N عند الـ notch."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "headingEn": "Wear mechanisms",
+   "headingAr": "الـ mechanisms",
+   "explanationEn": [
+    "A mechanism explains **why** the tool loses material. Most mechanisms become faster at higher cutting speeds and temperatures."
+   ],
+   "explanationAr": [],
+   "mechanisms": [
+    {
+     "id": "abrasion",
+     "nameEn": "Abrasion",
+     "answerEn": "Hard particles remove small portions of the tool on the flank and rake surfaces. Two-body: the particle is embedded in one body. Three-body: it is trapped between the two.",
+     "explanationAr": "زي الصنفرة بالظبط."
+    },
+    {
+     "id": "diffusion",
+     "nameEn": "Diffusion",
+     "answerEn": "At high temperature, atoms migrate across the tool-chip boundary, and the tool surface loses the atoms responsible for its hardness.",
+     "explanationAr": "الـ tool بيفقد ذرات زي C وCo، فيلين."
+    },
+    {
+     "id": "oxidation",
+     "nameEn": "Oxidation",
+     "answerEn": "A chemical reaction at about 800 °C: tool components (especially the Co binder) react with atmospheric oxygen. The surface becomes porous and brittle and is removed by the chip. Causes severe depth-of-cut notch wear.",
+     "explanationAr": "زي الصدأ، وبيحصل عند الحد المكشوف للهوا."
+    },
+    {
+     "id": "fatigue",
+     "nameEn": "Fatigue",
+     "answerEn": "Repeated passage, or cyclic heating and cooling in interrupted cutting, develops cracks. These lead to chipping and, at worst, catastrophic failure.",
+     "explanationAr": "زي سلك بتتنيه رايح جاي."
+    },
+    {
+     "id": "adhesion",
+     "nameEn": "Adhesion",
+     "answerEn": "High temperature and pressure weld the work to the tool. The welded joint is stronger than one of the bodies and rips a particle out of it.",
+     "explanationAr": "زي لزقة قوية بتشيل الدهان معاها."
+    },
+    {
+     "id": "chemical",
+     "nameEn": "Chemical reaction",
+     "answerEn": "Chemical and electrolytic wear in the presence of cutting fluids. Corrosion is caused by free sulphur or chlorine in extreme pressure additives.",
+     "explanationAr": "طبقة طرية بتتكون وتتشال بالـ abrasion."
+    }
+   ]
+  },
+  {
+   "headingEn": "Flank, crater and notch wear",
+   "headingAr": "اللي المحاضرة بتركز عليه",
+   "explanationEn": [
+    "These are the forms the lecture and Sheet 4 ask about most. Learn the location, the cause and the measured value of each.",
+    "Tool wear is measured with a toolmaker’s microscope, a stylus instrument (profilometer) or a scanning electron microscope. A **dynamometer** measures forces, not wear."
+   ],
+   "explanationAr": [
+    "قياس الـ wear: toolmaker’s microscope, stylus (profilometer), SEM. الـ **dynamometer** بيقيس قوى مش wear."
+   ],
+   "table": [
+    [
+     "",
+     "Flank wear",
+     "Crater wear",
+     "Notch wear"
+    ],
+    [
+     "Location",
+     "Flank face",
+     "Rake face",
+     "Depth-of-cut line"
+    ],
+    [
+     "Contact",
+     "Workpiece-tool",
+     "Chip-tool",
+     "Tool-shoulder"
+    ],
+    [
+     "Causes",
+     "Abrasion + adhesion",
+     "Abrasion + diffusion (adhesion may help)",
+     "Work-hardened material, chip edge abrasion, oxidation"
+    ],
+    [
+     "Measure",
+     "$VB_B$",
+     "$KT$",
+     "$VB_N$"
+    ]
+   ],
+   "trapEn": "**Diffusion** is not a cause of flank wear. The statement \"flank wear is a combination of abrasion, diffusion and adhesion\" was False in Final 2025.",
+   "trapAr": "الـ flank wear مش بسبب **diffusion**. \"Flank wear = abrasion + diffusion + adhesion\" جت False في فاينل 2025."
+  }
+ ],
+ "sheetQuestions": [
+  {
+   "id": "l7-q1",
+   "questionEn": "With the help of sketch, show the different types of wear in the cutting tool?",
+   "answerEn": [
+    "Flank wear: abrasion and adhesion on the flank face",
+    "Crater wear: abrasion and diffusion on the rake face",
+    "Plastic deformation (nose wear): high pressure with high temperature",
+    "Notch wear: work hardening, chip edge abrasion, oxidation",
+    "Thermal cracking: cyclic heating and cooling in interrupted cutting",
+    "Mechanical fatigue cracking: repeated loads, extreme shock loads",
+    "Chipping: local load exceeds the edge strength in intermittent cutting",
+    "Fracture: heavy cutting conditions, brittle tools",
+    "BUE: ductile materials at low speed and low rake"
+   ],
+   "explanationEn": "Final 2025 asked for at least four. The easiest to draw are flank, crater, notch and thermal cracks.",
+   "explanationAr": "فاينل 2025 طلب at least four. أسهل أربعة في الرسم: flank, crater, notch, thermal cracks.",
+   "figures": [],
+   "showWearTypes": true
+  },
+  {
+   "id": "l7-q2",
+   "questionEn": "Discuss the general mechanism that causes tool wear?",
+   "answerEn": [
+    "**Abrasion:** hard particles remove small portions of the tool (two-body or three-body).",
+    "**Diffusion:** atoms migrate at the tool-chip boundary at high temperature, and the tool loses its hardness.",
+    "**Oxidation:** Co binder reacts with oxygen at around 800 °C, giving a porous, brittle surface and severe notch wear.",
+    "**Fatigue:** repeated or cyclic thermal and mechanical loading leads to cracks and chipping.",
+    "**Adhesion:** pressure welding between work and tool, then particles are ripped out.",
+    "**Chemical reaction:** with cutting fluids, mainly free sulphur or chlorine.",
+    "Most are accelerated at higher cutting speeds and temperatures."
+   ],
+   "explanationEn": "For each one write the cause, what happens to the surface, and an example.",
+   "explanationAr": "لكل واحد: سبب + اللي بيحصل للسطح + مثال.",
+   "figures": []
+  },
+  {
+   "id": "l7-q3",
+   "questionEn": "Name the factors that contribute to the formation of the flank wear, the crater wear and the notch wear?",
+   "answerEn": [
+    "**Flank:** severe abrasion by hard components of the workpiece, and adhesion.",
+    "**Crater:** abrasion (hard particle grinding) and diffusion between chip and tool. Adhesion may be involved. Occurs with soft steels and ductile irons at high speed with continuous chips.",
+    "**Notch:**",
+    [
+     "mechanical abrading by materials with high work hardening and high tool-tip temperature",
+     "abrasion by the hard saw-tooth outer edge of the chip",
+     "oxidation from the sides of the major and minor cutting edges"
+    ]
+   ],
+   "explanationEn": "Notch wear is reduced by round inserts or chamfered edges, and by changing the depth of cut.",
+   "explanationAr": "الـ notch بتقل باستخدام rounded inserts أو chamfered edges وتغيير الـ DOC.",
+   "figures": [
+    "wearmap"
+   ]
+  },
+  {
+   "id": "l7-q4",
+   "questionEn": "What are the factors that the tool wear depends on? And what is the importance of studying tool wear?",
+   "answerEn": [
+    "**Factors:** tool material and geometry, workpiece material, cutting parameters (speed, feed, depth), cutting fluids, machine-tool characteristics.",
+    "**Importance:** wear leads to tool breakage, loses dimensional control, deteriorates the surface finish and increases heat. Studying it tells us when to change the tool."
+   ],
+   "explanationEn": "The importance part is collected from the drawbacks of flank wear in L7 and the definition of tool life in L8. It is not a ready list in one lecture.",
+   "explanationAr": "جزء الأهمية مجمّع من عيوب الـ flank wear في L7 وتعريف الـ tool life في L8، مش قائمة جاهزة في محاضرة.",
+   "figures": []
+  }
+ ],
+ "quiz": [
+  {
+   "questionEn": "In which tool wear mechanism does contact with hard particles of the workpiece remove small portions of the tool in both flank and rake surface?",
+   "optionsEn": [
+    "Abrasion",
+    "Diffusion",
+    "Fatigue",
+    "Adhesion"
+   ],
+   "correctIndex": 0,
+   "whyEn": "Hard particles mean abrasion.",
+   "whyAr": "Hard particles = abrasion.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "In which mechanism does cyclic heating and cooling associated with interrupted cutting lead to cracks?",
+   "optionsEn": [
+    "Diffusion",
+    "Oxidation",
+    "Adhesion",
+    "Fatigue"
+   ],
+   "correctIndex": 3,
+   "whyEn": "Cyclic loading means fatigue.",
+   "whyAr": "Cyclic = fatigue.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Which one of the following instruments is not used for tool wear measuring?",
+   "optionsEn": [
+    "Dynamometer",
+    "Toolmaker microscope",
+    "SEM",
+    "Stylus"
+   ],
+   "correctIndex": 0,
+   "whyEn": "A dynamometer measures forces.",
+   "whyAr": "الـ dynamometer بيقيس القوى.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Which tool wear occurs when ductile materials are machined at low cutting speeds and low rake angles?",
+   "optionsEn": [
+    "Catastrophic fracture",
+    "Cutting edge chipping",
+    "Built-up edge",
+    "Thermal cracking"
+   ],
+   "correctIndex": 2,
+   "whyEn": "These are the same conditions as the chip with BUE in L6.",
+   "whyAr": "نفس ظروف الـ BUE chip في L6.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Flank wear is the result of combination between abrasion, diffusion and adhesion mechanisms",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "whyEn": "Flank wear is abrasion and adhesion only. Diffusion belongs to crater wear.",
+   "whyAr": "Abrasion + adhesion بس. الـ diffusion مع الـ crater.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The crater depth is denoted by",
+   "optionsEn": [
+    "VB",
+    "KT",
+    "VBN",
+    "Kr"
+   ],
+   "correctIndex": 1,
+   "whyEn": "KT is the greatest distance from the original face to the bottom of the crater.",
+   "whyAr": "أقصى مسافة بين قاع الحفرة والسطح الأصلي."
+  },
+  {
+   "questionEn": "Oxidation usually results in severe",
+   "optionsEn": [
+    "Crater wear",
+    "Notch wear",
+    "Thermal cracks",
+    "BUE"
+   ],
+   "correctIndex": 1,
+   "whyEn": "The depth-of-cut line is exposed to the air.",
+   "whyAr": "عند خط الـ depth of cut، مكشوف للهوا."
+  },
+  {
+   "questionEn": "Thermal cracks are ........ to the cutting edge",
+   "optionsEn": [
+    "Parallel",
+    "Perpendicular",
+    "At 45°",
+    "Random"
+   ],
+   "correctIndex": 1,
+   "whyEn": "They appear at regular distances along the edge.",
+   "whyAr": "وبمسافات منتظمة على طول الحافة."
+  }
+ ]
+}

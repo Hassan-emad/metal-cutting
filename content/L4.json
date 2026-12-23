@@ -1,0 +1,478 @@
+{
+ "id": "L4",
+ "titleEn": "Theory of metal cutting",
+ "titleAr": "القوى والقدرة وهندسة الـ chip",
+ "sheet": "Sheet 2",
+ "examNoteAr": "مسألة كاملة مضمونة تقريبًا: جت في فاينل 2025 وميد 2026، ومعاها رسم Merchant circle والإثبات.",
+ "keyPoints": [
+  {
+   "en": "Orthogonal: the edge is perpendicular to the motion, with two forces, $F_c$ and $F_t$. Oblique: the edge is inclined, with three forces.",
+   "ar": "**Orthogonal:** الحافة عمودية على الحركة، وقوتين بس $F_c$ و$F_t$. **Oblique:** الحافة مايلة، و3 قوى."
+  },
+  {
+   "en": "A dynamometer measures $F_c$ and $F_t$. The forces $F, N, F_s, F_n$ are calculated.",
+   "ar": "اللي بنقيسه بالـ dynamometer: $F_c$ و$F_t$. الباقي ($F, N, F_s, F_n$) بنحسبه."
+  },
+  {
+   "en": "One resultant $R$ is resolved three ways: cutting direction, shear plane ($φ$), rake face ($α$).",
+   "ar": "المحصلة واحدة $R$، وبنحللها 3 مرات: على اتجاه القطع، وعلى الـ shear plane ($φ$)، وعلى الـ rake face ($α$)."
+  },
+  {
+   "en": "The chip is thicker than the depth of cut, so $r = t/t_c < 1$ and $v_f < v_c$.",
+   "ar": "الـ chip أتخن من الـ depth of cut، فـ $r = t/t_c$ أقل من 1، وسرعته $v_f$ أقل من $v_c$."
+  },
+  {
+   "en": "When lengths are given: $r = L_c/L$, because volume is constant and there is no lateral flow.",
+   "ar": "لو معاك أطوال: $r = L_c/L$، لأن الحجم ثابت ومفيش lateral flow."
+  },
+  {
+   "en": "Problem order: $F, N$, then $μ$, $r$, $t_c$, $φ$, $v_f$, $HP_s$, $HP_m$.",
+   "ar": "ترتيب المسألة: $F, N$ ← $μ$ ← $r$ ← $t_c$ ← $φ$ ← $v_f$ ← $HP_s$ ← $HP_m$."
+  },
+  {
+   "en": "In L4, $α$ is the rake angle and $β$ is the friction angle. L5 uses them differently.",
+   "ar": "$α$ هنا = rake angle، و$β$ = friction angle. في L5 المعنى بيتغير!"
+  }
+ ],
+ "figures": [
+  {
+   "id": "merchant",
+   "titleEn": "Merchant circular force diagram",
+   "stepsAr": [
+    "ارسم Ft لفوق، ومن نهايتها Fc لليمين.",
+    "وصّل أول نقطة بآخر نقطة: دي R.",
+    "ارسم دايرة قطرها R. أي نقطة عليها بتعمل زاوية 90° مع طرفي القطر.",
+    "من طرف R ميّل بزاوية φ عن Fc: دي Fs، وعمودي عليها Fn.",
+    "من بداية R انزل بزاوية α عن الأفقي: دي N، وعمودي عليها F.",
+    "الزاوية بين N وR هي β (friction angle)."
+   ]
+  },
+  {
+   "id": "cut",
+   "titleEn": "Forces on the chip and tool",
+   "stepsAr": [
+    "ارسم الشغلانة والـ chip والـ tool.",
+    "الـ shear plane من سن الـ tool لفوق، بزاوية φ من الأفقي.",
+    "α بين الرأسي والـ rake face.",
+    "Fc مع اتجاه القطع، وFt عمودي عليها.",
+    "Fs على الـ shear plane، وFn عمودي عليه.",
+    "F على الـ rake face، وN عمودي عليه."
+   ]
+  },
+  {
+   "id": "velocity",
+   "titleEn": "Velocity triangle",
+   "stepsAr": [
+    "vc أفقي.",
+    "vf موازي للـ rake face، يعني مايل α عن الرأسي.",
+    "vs بيقفل المثلث بزاوية φ (في اتجاه الـ shear plane)."
+   ]
+  },
+  {
+   "id": "ortho",
+   "titleEn": "Orthogonal vs oblique cutting",
+   "stepsAr": [
+    "الحافة 90° على الحركة.",
+    "الحافة مايلة على الحركة.",
+    "قوتين مقابل ثلاثة."
+   ]
+  },
+  {
+   "id": "turnforces",
+   "titleEn": "Forces in turning (oblique)",
+   "stepsAr": [
+    "الشغلانة بتلف حوالين محورها.",
+    "الـ tool من الجنب.",
+    "Ff موازية للمحور وبتقاوم الـ feed، وFr بتزق الـ tool لبره.",
+    "Fc مماسية (خارجة من الورقة هنا)، وبتستهلك معظم القدرة."
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "headingEn": "Deriving F, N, Fs and Fn",
+   "headingAr": "إثبات F وN وFs وFn خطوة خطوة",
+   "explanationEn": [
+    "$F_c$ and $F_t$ are measured. To find the other forces, resolve them along two inclined directions: the shear plane and the rake face.",
+    "**Along the shear plane:** $F_c$ makes the angle $φ$ with the plane, so its component is $F_c cos φ$. The component of $F_t$ acts the opposite way.",
+    "$F_s = F_c cos φ − F_t sin φ$",
+    "**Normal to the shear plane:** both components act in the same direction, so they are added.",
+    "$F_n = F_t cos φ + F_c sin φ$",
+    "**Along the rake face:** the face is inclined by $α$ from the vertical. Both components act together.",
+    "$F = F_t cos α + F_c sin α$",
+    "**Normal to the rake face:** $F_c cos α$ presses on the face, and $F_t sin α$ acts away from it.",
+    "$N = F_c cos α − F_t sin α$"
+   ],
+   "explanationAr": [
+    "الفكرة: $F_c$ و$F_t$ معروفين، وعايز مركباتهم على محورين مايلين. كل قوة ليها مركبتين (cos للأقرب، وsin للأبعد).",
+    "**على الـ shear plane:** الـ $F_c$ بينها وبين المستوى زاوية $φ$، فمركبتها عليه $F_c cos φ$. والـ $F_t$ بتشد عكسه بـ $F_t sin φ$. يبقى:",
+    "$F_s = F_c cos φ − F_t sin φ$",
+    "**عمودي عليه:** المركبتين في نفس الاتجاه، فبنجمع:",
+    "$F_n = F_t cos φ + F_c sin φ$",
+    "**على الـ rake face:** الـ face مايل $α$ عن الرأسي، والـ $F_t$ رأسية، فمركبتها $F_t cos α$، والـ $F_c$ مركبتها $F_c sin α$، والاتنين مع بعض:",
+    "$F = F_t cos α + F_c sin α$",
+    "**عمودي عليه:** $F_c cos α$ بتضغط على الـ face، و$F_t sin α$ بتبعد عنه:",
+    "$N = F_c cos α − F_t sin α$"
+   ],
+   "trapEn": "$N$ has a **minus** sign with $F_t sin α$. Check your answer: $F² + N²$ must equal $F_c² + F_t²$.",
+   "trapAr": "إشارة N **سالب** مع $F_t sin α$. فيه حل متداول لشيت 2 كاتبها موجب، وده بيغلّط $μ$. للتأكد: لازم $F² + N² = F_c² + F_t²$."
+  },
+  {
+   "headingEn": "Deriving tan φ",
+   "headingAr": "إثبات tan φ",
+   "explanationEn": [
+    "The shear plane has the same length seen from the workpiece side and from the chip side:",
+    "$t / sin φ = t_c / cos(φ − α)$",
+    "So the chip thickness ratio is:",
+    "$r = t / t_c = sin φ / cos(φ − α)$",
+    "Expand the cosine:",
+    "$r (cos φ cos α + sin φ sin α) = sin φ$",
+    "Divide by $cos φ$:",
+    "$r cos α + r sin α tan φ = tan φ$",
+    "Solve for $tan φ$:",
+    "$tan φ = r cos α / (1 − r sin α)$"
+   ],
+   "explanationAr": [
+    "طول الـ shear plane واحد من الناحيتين: $t / sin φ = t_c / cos(φ − α)$",
+    "يبقى $r = t/t_c = sin φ / cos(φ − α)$",
+    "فُك الـ cos: $r (cos φ cos α + sin φ sin α) = sin φ$",
+    "اقسم على $cos φ$: $r cos α + r sin α tan φ = tan φ$",
+    "إذن $tan φ = r cos α / (1 − r sin α)$"
+   ]
+  },
+  {
+   "headingEn": "Velocities and power",
+   "headingAr": "السرعات والقدرة",
+   "explanationEn": [
+    "The volume does not change, so $v_c t = v_f t_c$. The chip velocity along the tool face is:",
+    "$v_f = r v_c$",
+    "The velocity along the shear plane is:",
+    "$v_s = v_c cos α / cos(φ − α)$",
+    "Horsepower at the spindle, with $F_c$ in lb and $v_c$ in ft/min:",
+    "$HP_s = F_c v_c / 33000$",
+    "Horsepower at the motor:",
+    "$HP_m = HP_s / E$",
+    "Metal removal rate in in³/min, then unit horsepower:",
+    "$Q = 12 t f_r v_c$",
+    "$P = HP_s / Q$",
+    "Only $F_c$ is used for power. The feed force consumes little power, and the radial force consumes almost none."
+   ],
+   "explanationAr": [
+    "من ثبات الحجم: $v_c t = v_f t_c$ يبقى $v_f = r v_c$",
+    "$v_s = v_c cos α / cos(φ − α)$",
+    "$HP_s = F_c v_c / 33000$ (lb, ft/min) و $HP_m = HP_s / E$",
+    "$Q = 12 t f_r v_c$ (in³/min) و $P = HP_s / Q$",
+    "الـ $F_c$ بس اللي في القدرة، لأن الـ feed قدرته صغيرة، والـ radial مابيعملش شغل تقريبًا."
+   ],
+   "trapEn": "For rpm use $N = 12 v / (π D)$ with the **diameter**. Dividing by the radius gives rad/min, not rpm.",
+   "trapAr": "الـ rpm: $N = 12 v / (π D)$. لو قسمت على نصف القطر هتطلع **rad/min** مش rpm. دي غلطة موجودة في الحل المتداول لمسألة 3."
+  },
+  {
+   "headingEn": "What affects the cutting forces",
+   "headingAr": "إيه اللي بيأثر على القوى؟",
+   "explanationEn": [
+    "A greater feed or depth of cut gives larger forces. A change in cutting **speed** does not change them significantly.",
+    "The cutting force falls by about 1% for each degree of back rake angle. A coolant reduces the forces slightly but greatly increases tool life."
+   ],
+   "explanationAr": [
+    "الـ feed والـ depth بيزودوا القوى. الـ cutting **speed** مابيغيرهاش بشكل ملحوظ.",
+    "زيادة الـ back rake بتقلل $F_c$ حوالي 1% لكل درجة. الـ coolant بيقللها شوية، بس بيطوّل عمر الـ tool كتير."
+   ],
+   "trapEn": "\"Tool forces are not changed significantly by a change in **feed** rate\" is **False**. The lecture says cutting **speed**.",
+   "trapAr": "True/False فاينل 2025: \"Tool forces are not changed significantly by a change in **feed** rate\" = **False**. الصح speed."
+  }
+ ],
+ "sheetQuestions": [
+  {
+   "id": "l4-q1",
+   "questionEn": "Illustrate Friction force, normal force to friction, shear force and normal force to shear in orthogonal cutting. Draw Merchant circular force diagram and derive equations for F, N, Fs and Fn as function of Cutting force Fc and Thrust force Ft.",
+   "answerEn": [
+    "**F:** friction force between chip and tool, along the rake face. **N:** normal to friction.",
+    "**Fs:** shear force that causes shear deformation in the shear plane. **Fn:** normal to shear.",
+    "Resolving Fc and Ft along and normal to the shear plane:",
+    "$F_s = F_c cos φ − F_t sin φ$",
+    "$F_n = F_t cos φ + F_c sin φ$",
+    "Resolving Fc and Ft along and normal to the rake face:",
+    "$F = F_t cos α + F_c sin α$",
+    "$N = F_c cos α − F_t sin α$",
+    "Check: both pairs have the same resultant R, so $F² + N² = F_s² + F_n² = F_c² + F_t²$."
+   ],
+   "explanationEn": "This is the most important question in the course. It came in Final 2025 and Midterm 2026. Practise until you can do it in 3 minutes.",
+   "explanationAr": "ده أهم سؤال في المنهج: جه في فاينل 2025 وفي ميد 2026. ارسمه لحد ما تعمله في 3 دقايق.",
+   "figures": [
+    "merchant",
+    "cut"
+   ]
+  },
+  {
+   "id": "l4-q2",
+   "questionEn": "Make a comparison between orthogonal cutting and oblique cutting in terms of the position of cutting edge in relative to feed motion, the force components, the direction of chip flow, the heat developed due to friction, tool life, shear force and amount of metal removal.",
+   "answerEn": [
+    {
+     "t": [
+      [
+       "Item",
+       "Orthogonal (2D)",
+       "Oblique (3D)"
+      ],
+      [
+       "Cutting edge",
+       "Perpendicular to feed motion",
+       "Inclined to feed motion"
+      ],
+      [
+       "Forces",
+       "Two: cutting, thrust",
+       "Three: cutting, thrust, radial"
+      ],
+      [
+       "Chip flow",
+       "Normal to the cutting edge",
+       "At an angle, forms a helix"
+      ],
+      [
+       "Heat per unit area",
+       "More",
+       "Less"
+      ],
+      [
+       "Tool life",
+       "Shorter",
+       "Longer"
+      ],
+      [
+       "Shear force",
+       "Acts on a smaller area",
+       "Acts on a larger area"
+      ],
+      [
+       "Metal removal",
+       "Less",
+       "Faster and more"
+      ]
+     ]
+    }
+   ],
+   "explanationEn": "Learn the reason, not only the table: the oblique edge has a longer contact, so load and heat are spread.",
+   "explanationAr": "احفظ السبب مش الجدول: الـ oblique حافته أطول في التلامس، فالحمل والحرارة بيتوزعوا.",
+   "figures": [
+    "ortho"
+   ]
+  },
+  {
+   "id": "l4-q3",
+   "questionEn": "Make a sketch for the orthogonal and oblique cutting and illustrate the force components on each of them",
+   "answerEn": [
+    "Orthogonal: $F_c$ in the direction of cutting and $F_t$ perpendicular to it.",
+    "Oblique (turning): $F_c$ tangential to the work surface, $F_f$ axial and resisting the feed, $F_r$ radial and pushing the tool out of the work."
+   ],
+   "explanationEn": "In order of power consumed: $F_c$, then $F_f$, then $F_r$.",
+   "explanationAr": "الترتيب من الأكبر في استهلاك القدرة: $F_c$ ثم $F_f$ ثم $F_r$.",
+   "figures": [
+    "ortho",
+    "turnforces"
+   ]
+  },
+  {
+   "id": "l4-q4",
+   "questionEn": "Problem 1: Block of 6 in. long is shaped. Rake angle = 10°, cutting speed = 70 ft/min, depth of cut = 0.025 in., length of chip = 5.2 in., horizontal cutting force = 950 lb, and vertical force = 315 lb. Find the coefficient of friction, chip ratio, shear plane angle, and velocity of the chip.",
+   "answerEn": [
+    "$F = F_t cos α + F_c sin α = 315 cos 10° + 950 sin 10° = 475.2 lb$",
+    "$N = F_c cos α − F_t sin α = 950 cos 10° − 315 sin 10° = 880.9 lb$",
+    "$μ = F / N = 475.2 / 880.9 = 0.539$",
+    "$r = L_c / L = 5.2 / 6 = 0.867$",
+    "$tan φ = r cos α / (1 − r sin α) = 1.005$, so $φ = 45.13°$",
+    "$v_f = r v_c = 0.867 × 70 = 60.67 ft/min$"
+   ],
+   "given": {
+    "al": 10,
+    "Fc": 950,
+    "Ft": 315,
+    "L": 6,
+    "Lc": 5.2,
+    "vc": 70,
+    "t": 0.025
+   },
+   "explanationEn": "If you get $μ = 0.48$, the sign in $N$ is wrong.",
+   "explanationAr": "لو طلعلك $μ = 0.48$ يبقى إشارة N غلط.",
+   "figures": []
+  },
+  {
+   "id": "l4-q5",
+   "questionEn": "Problem 2: A machine tool is machining a steel block where the length of the cut is 3 in., and the chip is straightened to 2.4 in. The rake angle is 40°. V = 35 ft/min, depth of cut = 0.008 in., horizontal and vertical cutting force = 275 and 95 lb. Find the coefficient of friction, chip ratio, thickness of the chip, shear plane angle, and velocity of the chip along the tool face. Find the horsepower at the spindle and at the motor if the efficiency is 65%.",
+   "answerEn": [
+    "$F = F_t cos α + F_c sin α = 95 cos 40° + 275 sin 40° = 249.5 lb$",
+    "$N = F_c cos α − F_t sin α = 275 cos 40° − 95 sin 40° = 149.6 lb$",
+    "$μ = F / N = 249.5 / 149.6 = 1.668$",
+    "$r = L_c / L = 2.4 / 3 = 0.800$",
+    "$t_c = t / r = 0.008 / 0.800 = 0.0100 in$",
+    "$tan φ = r cos α / (1 − r sin α) = 1.262$, so $φ = 51.60°$",
+    "$v_f = r v_c = 0.800 × 35 = 28.00 ft/min$",
+    "$HP_s = F_c v_c / 33000 = 275 × 35 / 33000 = 0.292 hp$",
+    "$HP_m = HP_s / E = 0.292 / 0.65 = 0.449 hp$"
+   ],
+   "given": {
+    "al": 40,
+    "Fc": 275,
+    "Ft": 95,
+    "L": 3,
+    "Lc": 2.4,
+    "vc": 35,
+    "t": 0.008,
+    "E": 0.65
+   },
+   "explanationEn": "Final 2025 had this same problem with different numbers.",
+   "explanationAr": "فاينل 2025 جاب نفس المسألة دي بأرقام مختلفة بس.",
+   "figures": []
+  },
+  {
+   "id": "l4-q6",
+   "questionEn": "Problem 3: Cutting conditions are feed, 0.010 ipr; cutting speed, 175 ft/min; and depth of cut, 0.200 in. The stock diameter is 3.5 in. Find the rpm and the volumetric rate of machining",
+   "answerEn": [
+    "$N = 12 v_c / (π D) = 12 × 175 / (π × 3.5) = 191 rpm$",
+    "$Q = 12 t f_r v_c = 12 × 0.200 × 0.010 × 175 = 4.2 in³/min$"
+   ],
+   "explanationEn": "The value 1200 in the common solution is in rad/min. Divide it by 2π to get 191 rpm.",
+   "explanationAr": "الرقم 1200 في الحل المتداول هو rad/min. اقسمه على 2π يطلع 191.",
+   "figures": []
+  },
+  {
+   "id": "l4-q7",
+   "questionEn": "Problem 4: A boring operation indicates a cutting force of 225 lb and cutting speed of 180 ft/min. Find the spindle horsepower if the efficiency of the spindle = 92%. Find the motor horsepower. Convert to SI units.",
+   "answerEn": [
+    "$HP_s = 225 × 180 / 33000 = 1.227 hp = 0.915 kW$",
+    "$HP_m = HP_s / E = 1.227 / 0.92 = 1.334 hp = 0.995 kW$"
+   ],
+   "explanationEn": "The motor power must always be larger than the spindle power.",
+   "explanationAr": "قدرة الموتور لازم تطلع أكبر من قدرة الـ spindle دايمًا.",
+   "figures": []
+  },
+  {
+   "id": "l4-q8",
+   "questionEn": "Problem 5: A machine tool is equipped with a wattmeter for input power and a dynamometer for cutting force. There is a cutting velocity of 50 m/min, wattmeter reading of 2.5 kW, and a force from the dynamometer of 2000 N. Find the overall efficiency of the machine tool",
+   "answerEn": [
+    "$P_s = F_c v_c = 2000 × 50/60 = 1666.7 W$",
+    "$E = 1666.7 / 2500 = 0.667 = 66.7%$"
+   ],
+   "explanationEn": "Do not use 33000 here. It is only for lb and ft/min.",
+   "explanationAr": "ماتستخدمش 33000 هنا، دي لـ lb وft/min بس.",
+   "figures": []
+  }
+ ],
+ "quiz": [
+  {
+   "questionEn": "In the metal cutting process, the depth of cut is ........ the chip thickness",
+   "optionsEn": [
+    "Larger than",
+    "Smaller than",
+    "The same as",
+    "Not affected by"
+   ],
+   "correctIndex": 1,
+   "whyEn": "$t_c > t$, so $r < 1$.",
+   "whyAr": "$t_c > t$ عشان كدا $r < 1$.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "In oblique cutting, the cutting edge is ......... to the direction of feed motion",
+   "optionsEn": [
+    "Perpendicular",
+    "Parallel",
+    "Inclined",
+    "None of them"
+   ],
+   "correctIndex": 2,
+   "whyEn": "A perpendicular edge is orthogonal cutting.",
+   "whyAr": "Perpendicular دي الـ orthogonal.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Which one of these forces consumes the smallest amount of power?",
+   "optionsEn": [
+    "Radial force",
+    "Feed force",
+    "Tangential force",
+    "Axial force"
+   ],
+   "correctIndex": 0,
+   "whyEn": "There is almost no motion in its direction, so it uses almost no power.",
+   "whyAr": "مفيش حركة في اتجاهها تقريبًا، فمفيش قدرة.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "In turning operation, the radial force works in direction resisting",
+   "optionsEn": [
+    "The cutting speed",
+    "The feed rate",
+    "The depth of cut",
+    "None of them"
+   ],
+   "correctIndex": 2,
+   "whyEn": "It pushes the tool out of the work, against the depth of cut.",
+   "whyAr": "بتزق الـ tool لبره الشغلانة، يعني ضد الـ depth. (استنتاج من اتجاه القوة في L4.)",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "Tool forces are not changed significantly by a change in feed rate",
+   "optionsEn": [
+    "True",
+    "False"
+   ],
+   "correctIndex": 1,
+   "whyEn": "The lecture says cutting **speed**. A larger feed increases the forces.",
+   "whyAr": "المحاضرة قالت cutting **speed**. زيادة الـ feed بتزود القوى.",
+   "source": "Final 2025"
+  },
+  {
+   "questionEn": "The velocity of the chip is ...... the cutting velocity",
+   "optionsEn": [
+    "Larger than",
+    "Smaller than",
+    "The same as",
+    "Not affected by"
+   ],
+   "correctIndex": 1,
+   "whyEn": "$v_f = r v_c$ and $r < 1$.",
+   "whyAr": "$v_f = r v_c$ و$r < 1$.",
+   "source": "Midterm 2026"
+  },
+  {
+   "questionEn": "The friction force is developed along the",
+   "optionsEn": [
+    "Shear plane",
+    "Tool-chip interface",
+    "Tool-workpiece interface",
+    "Workpiece surface"
+   ],
+   "correctIndex": 1,
+   "whyEn": "It acts on the rake face, between the chip and the tool.",
+   "whyAr": "على الـ rake face بين الـ chip والـ tool.",
+   "source": "Midterm 2026"
+  },
+  {
+   "questionEn": "The tool force that consumes the greatest amount of power is",
+   "optionsEn": [
+    "Tangential force",
+    "Feed force",
+    "Radial force",
+    "Axial force"
+   ],
+   "correctIndex": 0,
+   "whyEn": "$F_c$ is the largest force and acts along the highest velocity.",
+   "whyAr": "الـ $F_c$ مع أكبر سرعة.",
+   "source": "Midterm 2026"
+  },
+  {
+   "questionEn": "Which forces can be measured directly by a dynamometer in orthogonal cutting?",
+   "optionsEn": [
+    "F and N",
+    "Fs and Fn",
+    "Fc and Ft",
+    "All of them"
+   ],
+   "correctIndex": 2,
+   "whyEn": "The other forces are calculated from these two.",
+   "whyAr": "الباقي بيتحسب منهم."
+  }
+ ]
+}

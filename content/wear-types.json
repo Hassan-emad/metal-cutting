@@ -1,0 +1,74 @@
+[
+ {
+  "id": "flank",
+  "nameEn": "Flank wear",
+  "whereEn": "Flank face, along the cutting edge",
+  "causesEn": "Abrasion and adhesion",
+  "explanationEn": "The most used measure for following tool life. It is measured by VB.",
+  "explanationAr": "الأكثر استخدامًا في متابعة عمر الـ tool. بيتقاس VB."
+ },
+ {
+  "id": "crater",
+  "nameEn": "Crater wear",
+  "whereEn": "Rake face",
+  "causesEn": "Abrasion and diffusion (adhesion may help)",
+  "explanationEn": "A hollow made by the rubbing of the chip at high speed. It is measured by KT.",
+  "explanationAr": "حفرة من احتكاك الـ chip في السرعات العالية. بيتقاس KT."
+ },
+ {
+  "id": "plastic",
+  "nameEn": "Plastic deformation (nose)",
+  "whereEn": "Tool nose",
+  "causesEn": "High pressure with elevated temperature",
+  "explanationEn": "The tip flattens because the material has softened.",
+  "explanationAr": "السن بيتبطط لأن المادة لانت."
+ },
+ {
+  "id": "notch",
+  "nameEn": "Notch wear",
+  "whereEn": "Depth-of-cut line",
+  "causesEn": "Work hardening, abrasion by chip edge, oxidation",
+  "explanationEn": "A deep notch that can break the tool.",
+  "explanationAr": "حز عميق ممكن يكسر الـ tool."
+ },
+ {
+  "id": "thermal",
+  "nameEn": "Thermal cracking",
+  "whereEn": "Perpendicular to the edge",
+  "causesEn": "Cyclic heating and cooling (interrupted cutting)",
+  "explanationEn": "Cracks at regular distances, as in milling.",
+  "explanationAr": "شروخ على مسافات منتظمة، زي الـ milling."
+ },
+ {
+  "id": "mech",
+  "nameEn": "Mechanical fatigue cracking",
+  "whereEn": "Near the cutting edge",
+  "causesEn": "Repeated loads, extreme shock loads",
+  "explanationEn": "The load is below the strength of the material, but it repeats.",
+  "explanationAr": "الحمل أقل من مقاومة المادة، بس بيتكرر."
+ },
+ {
+  "id": "chipping",
+  "nameEn": "Chipping",
+  "whereEn": "Cutting edge",
+  "causesEn": "Local load exceeds edge strength, intermittent cutting",
+  "explanationEn": "Small pieces break off the edge.",
+  "explanationAr": "حتت صغيرة بتطير من الحافة."
+ },
+ {
+  "id": "fracture",
+  "nameEn": "Fracture",
+  "whereEn": "Bulk of the tip",
+  "causesEn": "Heavy cutting conditions, brittle tool material",
+  "explanationEn": "Complete and sudden failure without warning.",
+  "explanationAr": "كسر كامل ومفاجئ من غير إنذار."
+ },
+ {
+  "id": "bue",
+  "nameEn": "Built-up edge",
+  "whereEn": "Tool tip, rake side",
+  "causesEn": "Ductile work, low speed, low rake angle",
+  "explanationEn": "Welded material changes the shape of the tip, then breaks away.",
+  "explanationAr": "مادة ملحومة بتغير شكل السن وبعدها تنكسر."
+ }
+]
